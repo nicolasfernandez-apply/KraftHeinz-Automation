@@ -1,7 +1,8 @@
 {
   "urls": [
-    "https://brands.prv.kraftheinz.com/velveeta"
+    "https://brands.prv.kraftheinz.com/fr-CA/GottaBeKD",
+    "https://brands.prv.kraftheinz.com/en-CA/GottaBeKD"
   ],
   "environment": "preview",
-  "tokensFile": "tokens/Tokens-Brands(M-V)/Velveeta - Red.tokens.json"
+  "tokensFile": "tokens/Tokens-Brands(K-L)/KD - Blue.tokens.json"
 }

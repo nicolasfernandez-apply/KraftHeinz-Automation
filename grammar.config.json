@@ -1,39 +1,16 @@
 {
   "pages": [
-  {
-      "name": "Crave Rules en-ca",
-      "url": "https://brands.prv.kraftheinz.com/en-CA/crave/Cravethegame-rules",
-      "environment": "preview",
-      "language": "English"
-    },{
-      "name": "KHEasyDinners Rules en-ca",
-      "url": "https://brands.prv.kraftheinz.com/en-CA/KHeasydinners-rules",
+    {
+      "name": "GottaBEKD English",
+      "url": "https://brands.prv.kraftheinz.com/en-CA/GottaBeKD",
       "environment": "preview",
       "language": "English"
     },
-     {
-      "name": "KHEasyDinners Rules fr-ca",
-      "url": "https://brands.prv.kraftheinz.com/fr-CA/KHeasydinners-rules",
+    {
+      "name": "GottaBEKD French",
+      "url": "https://brands.prv.kraftheinz.com/fr-CA/GottaBeKD",
       "environment": "preview",
       "language": "French"
-    },
-         {
-      "name": "Japan Ore Ida",
-      "url": "https://www.kraftheinz.com/ja-JP/ore-ida/our-story",
-      "environment": "production",
-      "language": "Japanese"
-    },
-         {
-      "name": "Heinz Turkey Sustainability",
-      "url": "https://www.heinz.com/tr-TR/sustainability",
-      "environment": "production",
-      "language": "Turkish"
-    },
-     {
-      "name": "KMC Creepypasta",
-      "url": "https://brands.prv.kraftheinz.com/kraft-mac-and-cheese/creepypasta",
-      "environment": "preview",
-      "language": "English"
     }
   ]
 }

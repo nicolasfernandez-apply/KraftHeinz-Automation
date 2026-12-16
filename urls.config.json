@@ -1,52 +1,13 @@
 {
   "comparisons": [
-              {
-      "name": "PowerMac 725 oz ",
-      "previewUrl": "https://brands.prv.kraftheinz.com/kraft-mac-and-cheese/products/00021000087433-power-mac-original-flavor-mac-cheese-macaroni-and-cheese-dinner",
-      "productionUrl": "https://www.kraftheinz.com/kraft-mac-and-cheese/products/00021000087433-power-mac-original-flavor-mac-cheese-macaroni-and-cheese-dinner"
-
-    },
-     
-                {
-      "name": "PowerMac 326 lb",
-      "previewUrl": "https://brands.prv.kraftheinz.com/kraft-mac-and-cheese/products/00021000086856-power-mac-original-flavor-mac-cheese-macaroni-and-cheese-dinner",
-      "productionUrl": "https://www.kraftheinz.com/kraft-mac-and-cheese/products/00021000086856-power-mac-original-flavor-mac-cheese-macaroni-and-cheese-dinner"
-
-    },
-         {
-      "name": "PowerMac White Cheddar",
-      "previewUrl": "https://brands.prv.kraftheinz.com/kraft-mac-and-cheese/products/00021000087402-power-mac-white-cheddar-mac-cheese-macaroni-and-cheese-dinner",
-      "productionUrl": "https://www.kraftheinz.com/kraft-mac-and-cheese/products/00021000087402-power-mac-white-cheddar-mac-cheese-macaroni-and-cheese-dinner"
-
-    },
+             
          {
       "name": "Crystal light refresher",
       "previewUrl": "https://brands.prv.kraftheinz.com/crystal-light/refresher",
       "productionUrl": "https://www.kraftheinz.com/crystal-light/refresher",
        "preAction": "fill-birth-date"
 
-    }
-    ,
-         {
-      "name": "Philadelphia lactose free cheese",
-      "previewUrl": "https://brands.prv.kraftheinz.com/philadelphia/products/00021000087266-lactose-free-original-cream-cheese",
-      "productionUrl": "https://www.kraftheinz.com/philadelphia/products/00021000087266-lactose-free-original-cream-cheese"
-
-    }
-    ,
-         {
-      "name": "Million point giveaway",
-      "previewUrl": "https://brands.prv.kraftheinz.com/en-CA/Millionpointgiveaway",
-      "productionUrl": "https://www.kraftheinz.com/en-CA/Millionpointgiveaway"
-
-    }
-    ,
-         {
-      "name": "Bet you a Cheeseburger",
-      "previewUrl": "https://brands.prv.kraftheinz.com/kraft-singles/BetYouACheeseburger",
-      "productionUrl": "https://www.kraftheinz.com/kraft-singles/BetYouACheeseburger"
-
-    }    ,
+    }  ,
          {
       "name": "Kraft singles results",
       "previewUrl": "https://brands.prv.kraftheinz.com/kraft-singles/thesinglegreatestcall/results",
@@ -62,97 +23,32 @@
       "previewUrl": "https://brands.prv.kraftheinz.com/kraft-singles/thesinglegreatestcall/rules",
       "productionUrl": "https://www.kraftheinz.com/kraft-singles/thesinglegreatestcall/rules"
 
-    },
-         {
-      "name": "Surejell strawberry jam",
-      "previewUrl": "https://brands.prv.kraftheinz.com/sure-jell/recipes/500467-sure-jell-strawberry-jam",
-      "productionUrl": "https://www.kraftheinz.com/sure-jell/recipes/500467-sure-jell-strawberry-jam"
+    },{
+      "name": "Cream Cheese Frosting",
+      "previewUrl": "https://brands.prv.kraftheinz.com/philadelphia/products/00021000084463-original-cream-cheese-frosting",
+      "productionUrl": "https://www.kraftheinz.com/philadelphia/products/00021000084463-original-cream-cheese-frosting"
 
-    },
-         {
-      "name": "Meals Made Easy",
-      "previewUrl": "https://brands.prv.kraftheinz.com/en-CA/FCLMealsMadeEasy",
-      "productionUrl": "https://www.kraftheinz.com/en-CA/FCLMealsMadeEasy"
-
-    },
-         {
-      "name": "kraft heinz en-CA  landing ",
-      "previewUrl": "https://brands.prv.kraftheinz.com/en-CA",
-      "productionUrl": "https://www.kraftheinz.com/en-CA"
-
-    },
-         {
-      "name": "Maxwell House Landing",
-      "previewUrl": "https://brands.prv.kraftheinz.com/maxwell-house",
-      "productionUrl": "https://www.kraftheinz.com/maxwell-house"
-
-    },
-         {
-      "name": "2 Million plates fr-CA ",
-      "previewUrl": "https://brands.prv.kraftheinz.com/fr-CA/2MILLIONSDASSIETTES",
-      "productionUrl": "https://www.kraftheinz.com/fr-CA/2MILLIONSDASSIETTES"
-
-    },
-         {
-      "name": "2 Million plates en-CA ",
-      "previewUrl": "https://brands.prv.kraftheinz.com/en-CA/twomillionplates",
-      "productionUrl": "https://www.kraftheinz.com/en-CA/twomillionplates"
-
-    },
-         {
-      "name": "TGI Fridays ",
-      "previewUrl": "https://brands.prv.kraftheinz.com/tgi-fridays/products ",
-      "productionUrl": "https://www.kraftheinz.com/tgi-fridays/products "
-
-    },
-         {
-      "name": "Heinz landing ",
-      "previewUrl": "https://heinz.prv.kraftheinz.com/",
-      "productionUrl": "https://www.heinz.com/"
-
-    },
-         {
-      "name": "FreshCo Products",
-      "previewUrl": "https://www.kraftheinz.com/en-CA/FreshCoBuy5Save10",
-      "productionUrl": "https://brands.prv.kraftheinz.com/en-CA/FreshCoBuy5Save10"
-
-    },
-         {
-      "name": "Velveeta Shells & Cheese",
-      "previewUrl": "https://brands.prv.kraftheinz.com/velveeta/recipes/4zolQjnYKoMdUnXom2djsA-buffalo-chicken-velveeta-shells-cheese",
-      "productionUrl": "https://www.kraftheinz.com/velveeta/recipes/4zolQjnYKoMdUnXom2djsA-buffalo-chicken-velveeta-shells-cheese"
-
-    },
-         {
-      "name": "Kraft Heinz landing",
+    },{
+      "name": "KH home page",
       "previewUrl": "https://brands.prv.kraftheinz.com/",
-      "productionUrl": "https://www.kraftheinz.com"
+      "productionUrl": "https://www.kraftheinz.com/"
 
-    },
-         {
-      "name": "Velveeta landing",
-      "previewUrl": "https://brands.prv.kraftheinz.com/velveeta",
-      "productionUrl": "https://www.kraftheinz.com/velveeta"
+    },{
+      "name": "Philadelphia Classic Cheesecake",
+      "previewUrl": "https://brands.prv.kraftheinz.com/philadelphia/recipes/501761-philadelphia-classic-cheesecake",
+      "productionUrl": "https://www.kraftheinz.com/philadelphia/recipes/501761-philadelphia-classic-cheesecake"
 
-    },
-         {
-      "name": "Velveeta Recipes",
-      "previewUrl": "https://brands.prv.kraftheinz.com/velveeta/recipes",
-      "productionUrl": "https://www.kraftheinz.com/velveeta/recipes"
-
-    },
-         {
-      "name": "Velveeta Products",
-      "previewUrl": "https://brands.prv.kraftheinz.com/velveeta/products",
-      "productionUrl": "https://www.kraftheinz.com/velveeta/products"
-
-    },
-         {
-      "name": "Velveeta Totchos",
-      "previewUrl": "https://brands.prv.kraftheinz.com/velveeta/recipes/33Bu4fbygwvjmyCWZpD5jQ-cheesy-totchos",
-      "productionUrl": "https://www.kraftheinz.com/velveeta/recipes/33Bu4fbygwvjmyCWZpD5jQ-cheesy-totchos"
+    },{
+      "name": "Heinz Gravy",
+      "previewUrl": "https://heinz.prv.kraftheinz.com/products/00013000798006-savory-beef-gravy",
+      "productionUrl": "https://www.heinz.com/products/00013000798006-savory-beef-gravy"
 
     }
+    
+    
+    
+    
+    
     
     
     
