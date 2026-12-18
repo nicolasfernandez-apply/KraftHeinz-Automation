@@ -13,6 +13,13 @@ import { requireAuthConfig, setupPreviewAuth } from './auth';
  * ever touching the Firebase email-lookup endpoint.
  */
 export default async function globalSetup(): Promise<void> {
+  // Suites that only touch public production pages (e.g. the asset-origin audit in CI)
+  // set this to skip the preview IAP login, so no preview credentials are needed.
+  if (process.env.SKIP_PREVIEW_AUTH === '1') {
+    console.log('[GlobalSetup] SKIP_PREVIEW_AUTH=1 — skipping preview auth setup');
+    return;
+  }
+
   // Ensure env vars are available (playwright.config.ts already calls this,
   // but global setup runs in the same process so they're inherited; call again
   // as a safe fallback for direct invocation).

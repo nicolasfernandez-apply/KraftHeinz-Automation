@@ -8,7 +8,8 @@
  * This script then:
  *   1. Writes environment.properties  (visible in the Allure "Environment" widget)
  *   2. Writes executor.json           (visible in the Allure "Executor" section)
- *   3. Runs `allure generate`         (produces allure-report/)
+ *   3. Writes categories.json         (splits asset-origin failures from page errors)
+ *   4. Runs `allure generate`         (produces allure-report/)
  */
 
 import { execSync } from 'child_process';
@@ -68,6 +69,24 @@ fs.writeFileSync(
   JSON.stringify(executor, null, 2),
 );
 console.log('Written: executor.json');
+
+// ── Write categories.json ─────────────────────────────────────────────────────
+// Groups failures in the Allure "Categories" tab. Providing a categories.json
+// replaces Allure's built-in ones, so the defaults are repeated at the end.
+// The first two match the message prefixes thrown by the asset-origin audit.
+const categories = [
+  { name: 'Asset origin: assets from other hosts', matchedStatuses: ['failed'], messageRegex: '[\\s\\S]*\\[ASSET ORIGIN\\][\\s\\S]*' },
+  { name: 'Page error: timeout / page did not load', matchedStatuses: ['failed', 'broken'], messageRegex: '[\\s\\S]*\\[PAGE ERROR\\][\\s\\S]*' },
+  { name: 'Ignored tests', matchedStatuses: ['skipped'] },
+  { name: 'Product defects', matchedStatuses: ['failed'] },
+  { name: 'Test defects', matchedStatuses: ['broken'] },
+];
+
+fs.writeFileSync(
+  path.join(ALLURE_RESULTS, 'categories.json'),
+  JSON.stringify(categories, null, 2),
+);
+console.log('Written: categories.json');
 
 // ── Generate Allure report ────────────────────────────────────────────────────
 console.log(`\nGenerating Allure report from ${ALLURE_RESULTS}/ → ${ALLURE_REPORT}/`);

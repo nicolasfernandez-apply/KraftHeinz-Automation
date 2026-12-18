@@ -76,9 +76,9 @@
 
     },
          {
-      "name": "kraft heinz en-CA  landing ",
-      "previewUrl": "https://brands.prv.kraftheinz.com/en-CA",
-      "productionUrl": "https://www.kraftheinz.com/en-CA"
+      "name": "kraft heinz landing ",
+      "previewUrl": "https://brands.prv.kraftheinz.com",
+      "productionUrl": "https://www.kraftheinz.com"
 
     },
          {
@@ -124,9 +124,27 @@
 
     },
          {
-      "name": "Kraft Heinz landing",
-      "previewUrl": "https://brands.prv.kraftheinz.com/",
-      "productionUrl": "https://www.kraftheinz.com"
+      "name": "KH entities",
+      "previewUrl": "https://brands.prv.kraftheinz.com/privacy-policy/khcentities",
+      "productionUrl": "https://www.kraftheinz.com/privacy-policy/khcentities"
+
+    },
+         {
+      "name": "KMC form",
+      "previewUrl": "https://brands.prv.kraftheinz.com/kraft-mac-and-cheese/cheesepowdersweepstakes",
+      "productionUrl": "https://www.kraftheinz.com/kraft-mac-and-cheese/cheesepowdersweepstakes"
+
+    },
+         {
+      "name": "KMC confirmation",
+      "previewUrl": "https://brands.prv.kraftheinz.com/kraft-mac-and-cheese/cheesepowdersweepstakes/confirmation",
+      "productionUrl": "https://www.kraftheinz.com/kraft-mac-and-cheese/cheesepowdersweepstakes/confirmation"
+
+    },
+         {
+      "name": "Crystal Light Flavors",
+      "previewUrl": "https://brands.prv.kraftheinz.com/crystal-light/hydrationeducation",
+      "productionUrl": "https://www.kraftheinz.com/crystal-light/hydrationeducation"
 
     }
     

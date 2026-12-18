@@ -1,8 +1,7 @@
 {
   "urls": [
-    "https://brands.prv.kraftheinz.com/fr-CA/KHeasydinners-rules",
-    "https://brands.prv.kraftheinz.com/en-CA/KHeasydinners-rules"
+    "https://brands.prv.kraftheinz.com/en-CA/SobeysKHV27"
   ],
   "environment": "preview",
-  "tokensFile": "tokens/Tokens-Brands(A-J)/Delimex - White.tokens.json"
+  "tokensFile": "tokens/Tokens-KH/KH - Violet.tokens.json"
 }
