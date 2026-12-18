@@ -1,0 +1,15 @@
+launch_status_failed 68
+launch_status_broken 0
+launch_status_passed 4
+launch_status_skipped 0
+launch_status_unknown 0
+launch_time_duration 199102
+launch_time_min_duration 3878
+launch_time_max_duration 37089
+launch_time_sum_duration 726927
+launch_time_start 1797620431813
+launch_time_stop 1797620630915
+launch_problems_product_defects 68
+launch_problems_asset_origin:_assets_from_other_hosts 68
+launch_retries_retries 0
+launch_retries_run 72

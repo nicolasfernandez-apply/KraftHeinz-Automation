@@ -1,0 +1,12 @@
+https://di.rlcdn.com/api/segment?pid=711905&pdata=Brand%3DLunchables
+    image — network:image
+https://di.rlcdn.com/api/segment?pdata=Brand%3DLunchables&pid=711905&redirect=1
+    image — network:image
+https://c.clarity.ms/c.gif
+    image — network:image
+https://c.bing.com/c.gif?ctsa=mr&CtsSyncId=94984E6E0FDD453E950C108A29C0E943&RedC=c.clarity.ms&MXFR=298F692E30766204174E711D34766CB3
+    image — network:image
+https://eu-west-1-wtb-tag-api.swaven.com/app/65cf8f80c9b8a30e571b94c8/track/view_page?v=1797620489540&rfr=&url=https%3A%2F%2Fwww.lunchables.com%2Fparents%2Fbuilds%2Frocket&url_pathname=%2Fparents%2Fbuilds%2Frocket&pageId=dd482aa9-6b08-459e-aa22-fc9f50c14d8a&dnt=true&_utests=null&dntDefault=true&locale=en&countries=%5B%22US%22%2C%22CA%22%5D&geoCountry=US&country=en&s_id=d3e11bf6-9f9f-47f6-b281-31670f0b81d7&s_ts=1797620489224&s_referrer=null&s_url=https%3A%2F%2Fwww.lunchables.com%2Fparents%2Fbuilds%2Frocket&flush=1
+    image — network:image
+https://c.clarity.ms/c.gif?ctsa=mr&CtsSyncId=94984E6E0FDD453E950C108A29C0E943&MUID=2A59427C1B5561D62B555A4F1A9160D0
+    image — network:image

@@ -1,0 +1,12 @@
+https://di.rlcdn.com/api/segment?pid=711905&pdata=Brand%3DLunchables
+    image — network:image
+https://di.rlcdn.com/api/segment?pdata=Brand%3DLunchables&pid=711905&redirect=1
+    image — network:image
+https://c.clarity.ms/c.gif
+    image — network:image
+https://c.bing.com/c.gif?ctsa=mr&CtsSyncId=31A40D574104438BB22CB878811242A6&RedC=c.clarity.ms&MXFR=21BC166353C6693636820E5057C667F6
+    image — network:image
+https://c.clarity.ms/c.gif?ctsa=mr&CtsSyncId=31A40D574104438BB22CB878811242A6&MUID=207A327E4A6364750CDD2A4D4BA765C1
+    image — network:image
+https://eu-west-1-wtb-tag-api.swaven.com/app/65cf8f80c9b8a30e571b94c8/track/view_page?v=1797620487423&rfr=&url=https%3A%2F%2Fwww.lunchables.com%2Fparents%2Fbuilds%2Fpenguin&url_pathname=%2Fparents%2Fbuilds%2Fpenguin&pageId=2d29a107-a8c5-4a21-a6e2-3a37d6f2b12d&dnt=true&_utests=null&dntDefault=true&locale=en&countries=%5B%22US%22%2C%22CA%22%5D&geoCountry=US&country=en&s_id=61c2088c-bc39-4153-b7b6-a63f4782e40e&s_ts=1797620487044&s_referrer=null&s_url=https%3A%2F%2Fwww.lunchables.com%2Fparents%2Fbuilds%2Fpenguin&flush=1
+    image — network:image

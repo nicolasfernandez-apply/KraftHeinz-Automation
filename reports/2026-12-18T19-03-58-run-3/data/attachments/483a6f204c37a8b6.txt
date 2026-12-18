@@ -1,0 +1,12 @@
+https://di.rlcdn.com/api/segment?pid=711905&pdata=Brand%3DLunchables
+    image — network:image
+https://c.clarity.ms/c.gif
+    image — network:image
+https://di.rlcdn.com/api/segment?pdata=Brand%3DLunchables&pid=711905&redirect=1
+    image — network:image
+https://c.bing.com/c.gif?ctsa=mr&CtsSyncId=2DB59D150A6948DFBCCEF8C3A4ABB550&RedC=c.clarity.ms&MXFR=3132E848524666E40465F07B564668BA
+    image — network:image
+https://c.clarity.ms/c.gif?ctsa=mr&CtsSyncId=2DB59D150A6948DFBCCEF8C3A4ABB550&MUID=38905B6E50BF6CFF32F8435D517B6D71
+    image — network:image
+https://eu-west-1-wtb-tag-api.swaven.com/app/65cf8f80c9b8a30e571b94c8/track/view_page?v=1797620503026&rfr=&url=https%3A%2F%2Fwww.lunchables.com%2Fparents%2Fbuilds%2Fviking-ship&url_pathname=%2Fparents%2Fbuilds%2Fviking-ship&pageId=39fe358f-682c-4b01-8b05-4e3954e16c64&dnt=true&_utests=null&dntDefault=true&locale=en&countries=%5B%22US%22%2C%22CA%22%5D&geoCountry=US&country=en&s_id=4a9cf912-01cb-4870-aaf5-fd3aef13ecc8&s_ts=1797620502632&s_referrer=null&s_url=https%3A%2F%2Fwww.lunchables.com%2Fparents%2Fbuilds%2Fviking-ship&flush=1
+    image — network:image

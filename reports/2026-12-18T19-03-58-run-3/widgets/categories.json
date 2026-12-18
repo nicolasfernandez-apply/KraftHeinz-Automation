@@ -1,0 +1,1 @@
+{"total":2,"items":[{"uid":"8fb3a91ba5aaf9de24cc8a92edc82b5d","name":"Product defects","statistic":{"failed":68,"broken":0,"skipped":0,"passed":0,"unknown":0,"total":68}},{"uid":"ce392d75ffda0b97b0fdce34a4bb49b8","name":"Asset origin: assets from other hosts","statistic":{"failed":68,"broken":0,"skipped":0,"passed":0,"unknown":0,"total":68}}]}

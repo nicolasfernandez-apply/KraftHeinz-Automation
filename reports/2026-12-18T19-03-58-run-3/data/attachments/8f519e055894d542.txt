@@ -1,0 +1,12 @@
+https://di.rlcdn.com/api/segment?pid=711905&pdata=Brand%3DLunchables
+    image — network:image
+https://c.clarity.ms/c.gif
+    image — network:image
+https://di.rlcdn.com/api/segment?pdata=Brand%3DLunchables&pid=711905&redirect=1
+    image — network:image
+https://c.bing.com/c.gif?ctsa=mr&CtsSyncId=C61C3E2396104729AA01BEB643B79471&RedC=c.clarity.ms&MXFR=14BB635E4BEE63AD17607B6D4FEE6DB9
+    image — network:image
+https://c.clarity.ms/c.gif?ctsa=mr&CtsSyncId=C61C3E2396104729AA01BEB643B79471&MUID=152180BD60BA6FFF13C7988E617E6E07
+    image — network:image
+https://eu-west-1-wtb-tag-api.swaven.com/app/65cf8f80c9b8a30e571b94c8/track/view_page?v=1797620482499&rfr=&url=https%3A%2F%2Fwww.lunchables.com%2Fparents%2Fbuilds%2Fufo&url_pathname=%2Fparents%2Fbuilds%2Fufo&pageId=39114d8b-2c4a-46bc-8123-f695fcfd4786&dnt=true&_utests=null&dntDefault=true&locale=en&countries=%5B%22US%22%2C%22CA%22%5D&geoCountry=US&country=en&s_id=72497011-a198-4d9e-be52-c98a9f599aa3&s_ts=1797620482088&s_referrer=null&s_url=https%3A%2F%2Fwww.lunchables.com%2Fparents%2Fbuilds%2Fufo&flush=1
+    image — network:image
