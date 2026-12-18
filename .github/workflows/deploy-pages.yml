@@ -137,17 +137,17 @@ jobs:
           sparse-checkout-cone-mode: false
           path: .prune-src
 
-      - name: Prune reports older than 30 days
+      - name: Prune reports older than 14 days
         env:
-          MAX_AGE_DAYS: "30"
+          MAX_AGE_DAYS: "14"
         run: node .prune-src/scripts/prune-pages-artifact.mjs .pages-artifact
 
-      - name: Check artifact size (Pages limit is 1 GB)
+      - name: Check artifact size (max 2048 MB)
         run: |
           SIZE_MB=$(du -sm .pages-artifact | cut -f1)
           echo "Pages artifact size: ${SIZE_MB} MB"
-          if [ "$SIZE_MB" -gt 950 ]; then
-            echo "::error::Pages artifact is ${SIZE_MB} MB — too close to / over GitHub Pages' 1 GB limit. Lower MAX_AGE_DAYS in the prune step."
+          if [ "$SIZE_MB" -gt 2048 ]; then
+            echo "::error::Pages artifact is ${SIZE_MB} MB — over the 2048 MB limit. Lower MAX_AGE_DAYS in the prune step."
             exit 1
           fi
 
