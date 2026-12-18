@@ -1,7 +1,7 @@
 {
   "urls": [
-    "https://brands.prv.kraftheinz.com/velveeta"
+    "https://brands.prv.kraftheinz.com/en-CA/SobeysKHV27"
   ],
   "environment": "preview",
-  "tokensFile": "tokens/Tokens-Brands(M-V)/Velveeta - Yellow.tokens.json"
+  "tokensFile": "tokens/Tokens-KH/KH - Violet.tokens.json"
 }

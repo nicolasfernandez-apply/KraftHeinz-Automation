@@ -17,6 +17,7 @@ export default defineConfig({
   reporter: [
     ['list'],
     ['html', { outputFolder: 'playwright-report', open: 'never' }],
+    ['./utils/audits/asset-origin-reporter.ts'],
     ['allure-playwright', { detail: true, outputFolder: 'allure-results', suiteTitle: false }],
   ],
   use: {
