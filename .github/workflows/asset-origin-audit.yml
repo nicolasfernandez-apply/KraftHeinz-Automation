@@ -38,7 +38,8 @@ permissions:
 jobs:
   audit:
     name: Asset Origin Audit
-    runs-on: ubuntu-latest
+    # Pinned: ubuntu-latest now resolves to 26.04, which Playwright 1.59 doesn't support.
+    runs-on: ubuntu-24.04
     timeout-minutes: 360
 
     steps:
