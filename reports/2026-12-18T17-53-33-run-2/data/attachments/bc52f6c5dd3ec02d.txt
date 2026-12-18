@@ -1,0 +1,12 @@
+https://di.rlcdn.com/api/segment?pid=711905&pdata=Brand%3DLunchables
+    image — network:image
+https://c.clarity.ms/c.gif
+    image — network:image
+https://di.rlcdn.com/api/segment?pdata=Brand%3DLunchables&pid=711905&redirect=1
+    image — network:image
+https://c.bing.com/c.gif?ctsa=mr&CtsSyncId=8AD7E6095E734B298FEC8AE9D1A5879B&RedC=c.clarity.ms&MXFR=1616AB4AE37F601423A4B379E77F6E2F
+    image — network:image
+https://c.clarity.ms/c.gif?ctsa=mr&CtsSyncId=8AD7E6095E734B298FEC8AE9D1A5879B&MUID=2986B6D9D1A365A932B0AEEAD04F64E3
+    image — network:image
+https://eu-west-1-wtb-tag-api.swaven.com/app/65cf8f80c9b8a30e571b94c8/track/view_page?v=1797616242339&rfr=&url=https%3A%2F%2Fwww.lunchables.com%2Fparents%2Fbuilds%2Fcastle&url_pathname=%2Fparents%2Fbuilds%2Fcastle&pageId=f06dbdf7-be43-458b-921b-1381f9536a4d&dnt=true&_utests=null&dntDefault=true&locale=en&countries=%5B%22US%22%2C%22CA%22%5D&geoCountry=US&country=en&s_id=a3a83cb3-950b-45c1-8d89-b0f9a450f356&s_ts=1797616241869&s_referrer=null&s_url=https%3A%2F%2Fwww.lunchables.com%2Fparents%2Fbuilds%2Fcastle&flush=1
+    image — network:image
