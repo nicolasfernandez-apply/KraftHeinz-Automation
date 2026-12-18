@@ -151,10 +151,17 @@ test.describe('Asset origin', () => {
         });
       }
 
-      if (result.status === 'error') throw new Error(`Could not check page: ${result.error}`);
+      // The prefixes and the "outcome" annotation let you tell the two failure kinds apart:
+      //   Playwright report search: annot:outcome=asset-failure | annot:outcome=page-error
+      //   Allure: categories in scripts/generate-allure-with-history.mjs match the prefixes.
+      if (result.status === 'error') {
+        testInfo.annotations.push({ type: 'outcome', description: 'page-error' });
+        throw new Error(`[PAGE ERROR] Could not check page: ${result.error}`);
+      }
       if (result.status === 'failed') {
+        testInfo.annotations.push({ type: 'outcome', description: 'asset-failure' });
         throw new Error(
-          `${result.failedAssets.length} asset(s) not served from [${config.baseUrls.join(', ')}]:\n` +
+          `[ASSET ORIGIN] ${result.failedAssets.length} asset(s) not served from [${config.baseUrls.join(', ')}]:\n` +
             result.failedAssets.map((a) => `  - ${a.url}  (${a.sources.join(', ')})`).join('\n'),
         );
       }

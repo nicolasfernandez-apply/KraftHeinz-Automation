@@ -1,0 +1,208 @@
+name: Asset Origin Audit
+
+# Checks every image/video asset on the given pages (DOM, meta tags, inline JSON and
+# network requests) and reports any asset not served from the allowed base URLs.
+# Inputs mirror asset-origin.config.json. Lists are comma-separated.
+# Results are published as an Allure report at /asset-origin/ on the Pages site
+# (via the asset-origin-history branch + deploy-pages.yml) when run from main.
+
+on:
+  workflow_dispatch:
+    inputs:
+      urls:
+        description: "Page URLs to audit (comma-separated). Optional if a sitemap is given."
+        required: false
+        default: "https://www.kraftheinz.com/"
+      sitemap:
+        description: "Sitemap or sitemap-index URL; every page in it is audited. Optional if URLs are given."
+        required: false
+        default: "https://www.kraftheinz.com/sitemap.xml"
+      base_urls:
+        description: "Allowed asset hosts (comma-separated). Supports host/path and *.wildcard.com"
+        required: true
+        default: "res.cloudinary.com, cdn.allotta.io"
+      ignore:
+        description: "URL fragments to skip (comma-separated), e.g. third-party hosts"
+        required: false
+        default: "onetrust.com, cookielaw.org, /favicon, gstatic.com/recaptcha, static-swaven.com, bazaarvoice.com, influenster.com, googletagmanager.com"
+      max_urls:
+        description: "Max pages to audit (blank = all). Handy for a trial run."
+        required: false
+        default: ""
+
+# Write access for history branch; Pages deployment is handled by deploy-pages.yml
+permissions:
+  contents: write
+  actions: read
+
+jobs:
+  audit:
+    name: Asset Origin Audit
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+
+    steps:
+      # ── Setup ────────────────────────────────────────────────────────────────
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: "npm"
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Install Playwright browsers
+        run: npx playwright install --with-deps chromium
+
+      # ── Build the audit config from the inputs ───────────────────────────────
+      # Inputs go through env vars (never interpolated into the shell command).
+      - name: Build audit config from inputs
+        env:
+          AO_URLS:      ${{ inputs.urls }}
+          AO_SITEMAP:   ${{ inputs.sitemap }}
+          AO_BASE_URLS: ${{ inputs.base_urls }}
+          AO_IGNORE:    ${{ inputs.ignore }}
+          AO_MAX_URLS:  ${{ inputs.max_urls }}
+        run: node scripts/build-asset-origin-config.mjs "$RUNNER_TEMP/asset-origin.config.json"
+
+      # ── Restore Allure history cache ─────────────────────────────────────────
+      - name: Restore Allure history cache
+        uses: actions/cache/restore@v4
+        with:
+          path: .allure-history-cache
+          key: allure-history-asset-origin-${{ github.ref_name }}-${{ github.run_id }}
+          restore-keys: allure-history-asset-origin-${{ github.ref_name }}-
+
+      # ── Run the audit ────────────────────────────────────────────────────────
+      # continue-on-error so the Allure report is always generated even when
+      # pages fail; the job is failed at the end based on this step's outcome.
+      - name: Run asset origin audit
+        id: run_audit
+        continue-on-error: true
+        env:
+          ASSET_ORIGIN_CONFIG: ${{ runner.temp }}/asset-origin.config.json
+          SKIP_PREVIEW_AUTH: "1"
+        run: npm run audit:asset-origin
+
+      - name: Show allure result count
+        if: always()
+        run: |
+          COUNT=$(find allure-results -maxdepth 1 -name "*-result.json" 2>/dev/null | wc -l | tr -d ' ')
+          echo "Test result files generated: ${COUNT}"
+          if [ "$COUNT" -eq 0 ]; then
+            echo "::warning::No allure result files found. The audit may have failed before producing results (e.g. sitemap could not be fetched)."
+          fi
+
+      # ── Inject previous Allure history ───────────────────────────────────────
+      - name: Inject previous Allure history
+        if: always() && hashFiles('.allure-history-cache/history') != ''
+        run: |
+          mkdir -p allure-results
+          cp -r .allure-history-cache/history allure-results/history
+
+      # ── Generate Allure report ───────────────────────────────────────────────
+      - name: Generate Allure report
+        if: always()
+        env:
+          URLS_CONFIG:       ${{ runner.temp }}/asset-origin.config.json
+          GITHUB_RUN_NUMBER: ${{ github.run_number }}
+          GITHUB_RUN_ID:     ${{ github.run_id }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+          GITHUB_SERVER_URL: ${{ github.server_url }}
+        run: npm run allure:generate
+
+      # ── Persist updated history in cache ─────────────────────────────────────
+      - name: Update Allure history cache payload
+        if: always()
+        run: |
+          mkdir -p .allure-history-cache
+          cp -r allure-report/history .allure-history-cache/history
+
+      - name: Save Allure history cache
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: .allure-history-cache
+          key: allure-history-asset-origin-${{ github.ref_name }}-${{ github.run_id }}
+
+      # ── Upload artifacts ─────────────────────────────────────────────────────
+      - name: Upload Allure report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: asset-origin-allure-run-${{ github.run_number }}
+          path: allure-report/
+          retention-days: 90
+
+      # The standalone JSON/HTML report (URLs checked + failed asset URLs).
+      - name: Upload asset origin report (JSON + HTML)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: asset-origin-report-run-${{ github.run_number }}
+          path: reports/asset-origin/
+          if-no-files-found: ignore
+          retention-days: 90
+
+      # ── Publish to the asset-origin-history branch ───────────────────────────
+      # deploy-pages.yml picks this up and publishes it to /asset-origin/.
+
+      - name: Configure Git identity
+        if: always() && github.ref == 'refs/heads/main'
+        run: |
+          git config --global user.name  "github-actions[bot]"
+          git config --global user.email "github-actions[bot]@users.noreply.github.com"
+
+      - name: Clone or initialise asset-origin-history branch
+        if: always() && github.ref == 'refs/heads/main'
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          REPO_URL="https://x-access-token:${GITHUB_TOKEN}@github.com/${{ github.repository }}.git"
+
+          if git ls-remote --exit-code --heads "$REPO_URL" asset-origin-history; then
+            git clone --branch asset-origin-history --single-branch "$REPO_URL" .pages-site
+            echo "Cloned asset-origin-history branch — $(git -C .pages-site rev-list --count HEAD) commit(s)"
+          else
+            echo "Branch asset-origin-history does not exist yet — creating orphan branch"
+            mkdir -p .pages-site
+            cd .pages-site
+            git init
+            git remote add origin "$REPO_URL"
+            git checkout --orphan asset-origin-history
+            git commit --allow-empty -m "chore: initialise asset-origin-history branch [skip ci]"
+          fi
+
+      - name: Update asset origin history dashboard
+        if: always() && github.ref == 'refs/heads/main'
+        env:
+          PAGES_SITE_DIR:    .pages-site
+          SOURCE_REPORT_DIR: allure-report
+          URLS_CONFIG:       ${{ runner.temp }}/asset-origin.config.json
+          SITE_TITLE:        "Asset Origin Audit"
+          GITHUB_RUN_NUMBER: ${{ github.run_number }}
+          GITHUB_RUN_ID:     ${{ github.run_id }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+          GITHUB_SERVER_URL: ${{ github.server_url }}
+          GITHUB_SHA:        ${{ github.sha }}
+        run: node scripts/update-pages-history-site.mjs
+
+      - name: Push asset-origin-history branch
+        if: always() && github.ref == 'refs/heads/main'
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          cd .pages-site
+          git push "https://x-access-token:${GITHUB_TOKEN}@github.com/${{ github.repository }}.git" \
+            HEAD:asset-origin-history
+
+      # ── Reflect the audit result in the run status ───────────────────────────
+      - name: Fail the run if the audit found problems
+        if: steps.run_audit.outcome == 'failure'
+        run: |
+          echo "::error::The audit reported failing pages (off-origin assets or page errors). See the Allure report / uploaded reports."
+          exit 1

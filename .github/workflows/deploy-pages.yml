@@ -13,6 +13,7 @@ on:
       - "Oscar Mayer — Navigation Tests"
       - "Heinz — Crawl & Compare"
       - "Heinz — Navigation Tests"
+      - "Asset Origin Audit"
     types: [completed]
     branches: [main]
 
@@ -102,6 +103,17 @@ jobs:
             echo "Heinz navigation dashboard included at /heinz/navigation/"
           else
             echo "heinz-nav-history branch not found — skipping /heinz/navigation/"
+          fi
+
+          # ── /asset-origin/: Asset origin audit dashboard ─────────────────────
+          if git ls-remote --exit-code --heads "$REPO_URL" asset-origin-history 2>/dev/null; then
+            git clone --branch asset-origin-history --single-branch "$REPO_URL" .asset-origin-site
+            mkdir -p .pages-artifact/asset-origin
+            cp -r .asset-origin-site/. .pages-artifact/asset-origin/
+            rm -rf .pages-artifact/asset-origin/.git
+            echo "Asset origin dashboard included at /asset-origin/"
+          else
+            echo "asset-origin-history branch not found — skipping /asset-origin/"
           fi
 
           # ── Fallback root index if neither branch exists yet ──────────────────
