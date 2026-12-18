@@ -137,9 +137,9 @@ jobs:
           sparse-checkout-cone-mode: false
           path: .prune-src
 
-      - name: Prune reports older than 30 days
+      - name: Prune reports older than 14 days
         env:
-          MAX_AGE_DAYS: "30"
+          MAX_AGE_DAYS: "14"
         run: node .prune-src/scripts/prune-pages-artifact.mjs .pages-artifact
 
       - name: Check artifact size (Pages limit is 1 GB)

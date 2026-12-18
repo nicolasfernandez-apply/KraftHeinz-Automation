@@ -12,7 +12,7 @@
  *      fixes the "Total Runs" counter, so the dashboard has no dead links.
  *
  * Usage: node scripts/prune-pages-artifact.mjs [root=.pages-artifact]
- * Env:   MAX_AGE_DAYS (default 30)
+ * Env:   MAX_AGE_DAYS (default 30; the deploy workflow sets 14)
  */
 import fs from 'fs';
 import path from 'path';
