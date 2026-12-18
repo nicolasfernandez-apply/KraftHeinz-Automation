@@ -127,6 +127,30 @@ jobs:
               > .pages-artifact/index.html
           fi
 
+      # Only recent reports are deployed: every history branch keeps all reports ever
+      # generated, and GitHub Pages rejects sites over 1 GB. The branches are untouched;
+      # only this artifact is pruned (and the dashboards are updated to match).
+      - name: Checkout prune script
+        uses: actions/checkout@v4
+        with:
+          sparse-checkout: scripts/prune-pages-artifact.mjs
+          sparse-checkout-cone-mode: false
+          path: .prune-src
+
+      - name: Prune reports older than 30 days
+        env:
+          MAX_AGE_DAYS: "30"
+        run: node .prune-src/scripts/prune-pages-artifact.mjs .pages-artifact
+
+      - name: Check artifact size (Pages limit is 1 GB)
+        run: |
+          SIZE_MB=$(du -sm .pages-artifact | cut -f1)
+          echo "Pages artifact size: ${SIZE_MB} MB"
+          if [ "$SIZE_MB" -gt 950 ]; then
+            echo "::error::Pages artifact is ${SIZE_MB} MB — too close to / over GitHub Pages' 1 GB limit. Lower MAX_AGE_DAYS in the prune step."
+            exit 1
+          fi
+
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
