@@ -11,13 +11,13 @@ import { buildHtml, buildReport } from './asset-origin-report';
  */
 export default class AssetOriginReporter implements Reporter {
   private results: PageAuditResult[] = [];
-  private baseUrls: string[] = [];
+  private forbiddenHosts: string[] = [];
 
   onTestEnd(test: TestCase, result: TestResult): void {
     const urlNote = test.annotations.find((a) => a.type === 'asset-origin-url');
     if (!urlNote?.description) return;
-    const basesNote = test.annotations.find((a) => a.type === 'asset-origin-base-urls');
-    if (basesNote?.description) this.baseUrls = JSON.parse(basesNote.description);
+    const basesNote = test.annotations.find((a) => a.type === 'asset-origin-forbidden-hosts');
+    if (basesNote?.description) this.forbiddenHosts = JSON.parse(basesNote.description);
 
     const attachment = result.attachments.find((a) => a.name === 'asset-origin-result' && a.body);
     if (attachment?.body) {
@@ -29,6 +29,7 @@ export default class AssetOriginReporter implements Reporter {
         status: 'error',
         assetsChecked: 0,
         failedAssets: [],
+        passedAssets: [],
         error: (result.error?.message ?? result.status).split('\n')[0],
       });
     }
@@ -36,7 +37,7 @@ export default class AssetOriginReporter implements Reporter {
 
   onEnd(_result: FullResult): void {
     if (this.results.length === 0) return;
-    const report = buildReport(this.baseUrls, this.results);
+    const report = buildReport(this.forbiddenHosts, this.results);
     const outDir = path.resolve(process.cwd(), 'reports', 'asset-origin');
     fs.mkdirSync(outDir, { recursive: true });
     const stamp = new Date().toISOString().replace(/[:.]/g, '-');
@@ -50,7 +51,7 @@ export default class AssetOriginReporter implements Reporter {
     console.log('ASSET ORIGIN AUDIT COMPLETE');
     console.log('='.repeat(72));
     console.log(`URLs checked : ${s.urlsChecked}  (passed ${s.passed}, failed ${s.failed}, errors ${s.errors})`);
-    console.log(`Bad assets   : ${s.failedAssets}`);
+    console.log(`Forbidden    : ${s.failedAssets}`);
     console.log(`JSON report  : ${jsonPath}`);
     console.log(`HTML report  : ${htmlPath}`);
     console.log('='.repeat(72) + '\n');

@@ -12,27 +12,27 @@ export interface FoundAsset {
   source: string;
 }
 
-// ── Base URL matching ────────────────────────────────────────────────────────
+// ── Forbidden host matching ──────────────────────────────────────────────────
 
-export interface BaseUrl {
+export interface ForbiddenHost {
   raw: string;
   host: string;
-  /** Path prefix the asset must live under ('' when the base is a bare host). */
+  /** Path prefix the asset must be under to count as forbidden ('' = the whole host). */
   pathPrefix: string;
 }
 
 /**
  * Accepts "cdn.example.com", "https://cdn.example.com", "https://cdn.example.com/dam/"
- * or a wildcard "*.example.com" (any subdomain, not the bare domain).
+ * or a wildcard "*.example.com" (any subdomain, NOT the bare domain — list both to block both).
  */
-export function parseBaseUrls(list: string[]): BaseUrl[] {
+export function parseForbiddenHosts(list: string[]): ForbiddenHost[] {
   return list.map((raw) => {
     const trimmed = raw.trim();
     let u: URL;
     try {
       u = new URL((/^https?:\/\//i.test(trimmed) ? trimmed : `https://${trimmed}`).replace('//*.', '//wildcard.'));
     } catch {
-      throw new Error(`Invalid base URL in config: "${raw}"`);
+      throw new Error(`Invalid forbidden host in config: "${raw}"`);
     }
     const pathPrefix = u.pathname === '/' ? '' : u.pathname.replace(/\/+$/, '');
     const host = u.hostname.toLowerCase().replace(/^wildcard\./, trimmed.includes('*.') ? '*.' : 'wildcard.');
@@ -40,8 +40,8 @@ export function parseBaseUrls(list: string[]): BaseUrl[] {
   });
 }
 
-/** Returns the base URL the asset comes from, or undefined when it comes from elsewhere. */
-export function matchBase(assetUrl: string, bases: BaseUrl[]): BaseUrl | undefined {
+/** Returns the forbidden host entry the asset URL matches, or undefined when it is allowed. */
+export function matchForbidden(assetUrl: string, forbidden: ForbiddenHost[]): ForbiddenHost | undefined {
   let u: URL;
   try {
     u = new URL(assetUrl);
@@ -49,7 +49,7 @@ export function matchBase(assetUrl: string, bases: BaseUrl[]): BaseUrl | undefin
     return undefined;
   }
   const host = u.hostname.toLowerCase();
-  return bases.find(
+  return forbidden.find(
     (b) => (b.host.startsWith('*.') ? host.endsWith(b.host.slice(1)) : b.host === host) && (!b.pathPrefix || u.pathname === b.pathPrefix || u.pathname.startsWith(b.pathPrefix + '/')),
   );
 }
@@ -178,22 +178,24 @@ export interface PageAuditResult {
   status: 'passed' | 'failed' | 'error';
   assetsChecked: number;
   failedAssets: GradedAsset[];
+  /** Every distinct asset that is NOT from a forbidden host. */
+  passedAssets: GradedAsset[];
   error?: string;
 }
 
+/** Folds duplicate references to one URL together and returns the assets that match a forbidden host. */
 export function gradeAssets(
   found: FoundAsset[],
-  bases: BaseUrl[],
-  ignore: string[],
-): { checked: number; failed: GradedAsset[] } {
+  forbidden: ForbiddenHost[],
+): { checked: number; failed: GradedAsset[]; passed: GradedAsset[] } {
   const byUrl = new Map<string, GradedAsset>();
   for (const a of found) {
-    const lower = a.url.toLowerCase();
-    if (ignore.some((frag) => lower.includes(frag))) continue;
     const entry = byUrl.get(a.url) ?? { url: a.url, kind: a.kind, sources: [] };
     if (!entry.sources.includes(a.source)) entry.sources.push(a.source);
     byUrl.set(a.url, entry);
   }
   const all = [...byUrl.values()];
-  return { checked: all.length, failed: all.filter((a) => !matchBase(a.url, bases)) };
+  const failed = all.filter((a) => matchForbidden(a.url, forbidden));
+  const passed = all.filter((a) => !matchForbidden(a.url, forbidden));
+  return { checked: all.length, failed, passed };
 }

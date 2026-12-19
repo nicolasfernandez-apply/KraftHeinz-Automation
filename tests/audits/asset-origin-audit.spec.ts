@@ -8,7 +8,8 @@
  *   - og:/twitter: meta tags and icon links
  *   - inline JSON (JSON-LD, __NEXT_DATA__, application/json scripts)
  *   - image/media network requests the browser actually made
- * and reports every asset whose hostname is not one of the "baseUrls".
+ * and fails the page's test when any asset comes from one of the "forbiddenHosts"
+ * (hostname match; "*.domain.com" matches subdomains; "host/path" limits to a path).
  *
  * One Playwright test per URL (failing when the page has off-origin assets).
  * Output: reports/asset-origin/asset-origin-<timestamp>.{json,html}, written by
@@ -24,7 +25,7 @@ import * as path from 'path';
 import {
   collectStaticAssets,
   gradeAssets,
-  parseBaseUrls,
+  parseForbiddenHosts,
   startNetworkCapture,
   PageAuditResult,
 } from '../../utils/audits/asset-origin-checker';
@@ -34,10 +35,8 @@ interface AssetOriginConfig {
   urls?: string[];
   /** A single sitemap (or sitemap index) URL. Combined with "urls" when both are given. */
   sitemap?: string;
-  /** Hostnames (or host + path prefix) every asset must come from. */
-  baseUrls: string[];
-  /** URL fragments to skip (third-party chrome such as cookie banners). */
-  ignore?: string[];
+  /** Hosts no asset may come from: "host", "host/path" or "*.domain.com". */
+  forbiddenHosts: string[];
   /** Cap on pages taken from the sitemap — handy for a trial run. */
   maxUrls?: number;
 }
@@ -48,7 +47,7 @@ function loadConfig(): AssetOriginConfig {
     throw new Error(
       `\nasset-origin.config.json not found: ${configPath}\n` +
         '  {\n    "sitemap": "https://example.com/sitemap.xml",   // OR "urls": ["https://example.com/a"]\n' +
-        '    "baseUrls": ["cdn.example.com"]\n  }\n',
+        '    "forbiddenHosts": ["old-dam.example.com"]\n  }\n',
     );
   }
   let cfg: AssetOriginConfig;
@@ -62,8 +61,8 @@ function loadConfig(): AssetOriginConfig {
   if (!hasUrls && !hasSitemap) {
     throw new Error('asset-origin.config.json must define "urls" (non-empty array), "sitemap" (string), or both.');
   }
-  if (!Array.isArray(cfg.baseUrls) || cfg.baseUrls.length === 0) {
-    throw new Error('asset-origin.config.json must define a non-empty "baseUrls" array.');
+  if (!Array.isArray(cfg.forbiddenHosts) || cfg.forbiddenHosts.length === 0) {
+    throw new Error('asset-origin.config.json must define a non-empty "forbiddenHosts" array.');
   }
   return cfg;
 }
@@ -114,8 +113,7 @@ function resolveUrls(cfg: AssetOriginConfig): string[] {
 }
 
 const config = loadConfig();
-const bases = parseBaseUrls(config.baseUrls);
-const ignore = (config.ignore ?? []).map((s) => s.trim().toLowerCase()).filter(Boolean);
+const forbidden = parseForbiddenHosts(config.forbiddenHosts);
 const urls = resolveUrls(config);
 
 test.describe('Asset origin', () => {
@@ -125,7 +123,7 @@ test.describe('Asset origin', () => {
     test(url, async ({ page }, testInfo) => {
       testInfo.annotations.push(
         { type: 'asset-origin-url', description: url },
-        { type: 'asset-origin-base-urls', description: JSON.stringify(config.baseUrls) },
+        { type: 'asset-origin-forbidden-hosts', description: JSON.stringify(config.forbiddenHosts) },
       );
 
       const capture = startNetworkCapture(page);
@@ -136,11 +134,11 @@ test.describe('Asset origin', () => {
         await triggerLazyLoading(page);
 
         const found = [...(await collectStaticAssets(page)), ...capture.stop()];
-        const { checked, failed } = gradeAssets(found, bases, ignore);
-        result = { url, status: failed.length ? 'failed' : 'passed', assetsChecked: checked, failedAssets: failed };
+        const { checked, failed, passed } = gradeAssets(found, forbidden);
+        result = { url, status: failed.length ? 'failed' : 'passed', assetsChecked: checked, failedAssets: failed, passedAssets: passed };
       } catch (err) {
         capture.stop();
-        result = { url, status: 'error', assetsChecked: 0, failedAssets: [], error: (err as Error).message.split('\n')[0] };
+        result = { url, status: 'error', assetsChecked: 0, failedAssets: [], passedAssets: [], error: (err as Error).message.split('\n')[0] };
       }
 
       await testInfo.attach('asset-origin-result', { body: JSON.stringify(result), contentType: 'application/json' });
@@ -161,7 +159,7 @@ test.describe('Asset origin', () => {
       if (result.status === 'failed') {
         testInfo.annotations.push({ type: 'outcome', description: 'asset-failure' });
         throw new Error(
-          `[ASSET ORIGIN] ${result.failedAssets.length} asset(s) not served from [${config.baseUrls.join(', ')}]:\n` +
+          `[ASSET ORIGIN] ${result.failedAssets.length} asset(s) served from forbidden host(s) [${config.forbiddenHosts.join(', ')}]:\n` +
             result.failedAssets.map((a) => `  - ${a.url}  (${a.sources.join(', ')})`).join('\n'),
         );
       }

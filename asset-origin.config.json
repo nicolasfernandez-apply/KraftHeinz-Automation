@@ -1,6 +1,5 @@
 {
   "urls": ["https://www.kraftheinz.com/"],
-  "sitemap": "https://www.kraftheinz.com/sitemap.xml",
-  "baseUrls": ["res.cloudinary.com", "cdn.allotta.io"],
-  "ignore": ["onetrust.com", "cookielaw.org", "/favicon", "gstatic.com/recaptcha","static-swaven.com", "bazaarvoice.com", "influenster.com","googletagmanager.com"]
+  "sitemap": "https://www.lunchables.com/sitemap.xml",
+  "forbiddenHosts": ["*.allotta.io", "*.cloudinary.com"]
 }
