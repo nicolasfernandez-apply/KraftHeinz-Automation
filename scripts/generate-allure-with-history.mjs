@@ -74,12 +74,15 @@ console.log('Written: executor.json');
 // Groups failures in the Allure "Categories" tab. Providing a categories.json
 // replaces Allure's built-in ones, so the defaults are repeated at the end.
 // The first two match the message prefixes thrown by the asset-origin audit.
+const UNLABELLED = '^(?![\\s\\S]*\\[(ASSET ORIGIN|PAGE ERROR)\\])[\\s\\S]*$';
 const categories = [
-  { name: 'Asset origin: assets from other hosts', matchedStatuses: ['failed'], messageRegex: '[\\s\\S]*\\[ASSET ORIGIN\\][\\s\\S]*' },
+  { name: 'Asset origin: assets from forbidden hosts', matchedStatuses: ['failed'], messageRegex: '[\\s\\S]*\\[ASSET ORIGIN\\][\\s\\S]*' },
   { name: 'Page error: timeout / page did not load', matchedStatuses: ['failed', 'broken'], messageRegex: '[\\s\\S]*\\[PAGE ERROR\\][\\s\\S]*' },
   { name: 'Ignored tests', matchedStatuses: ['skipped'] },
-  { name: 'Product defects', matchedStatuses: ['failed'] },
-  { name: 'Test defects', matchedStatuses: ['broken'] },
+  // Allure lists a test under EVERY category it matches, so the generic ones must
+  // exclude the labelled failures above or those would appear twice.
+  { name: 'Product defects', matchedStatuses: ['failed'], messageRegex: UNLABELLED },
+  { name: 'Test defects', matchedStatuses: ['broken'], messageRegex: UNLABELLED },
 ];
 
 fs.writeFileSync(
