@@ -1,0 +1,14 @@
+launch_status_failed 72
+launch_status_broken 0
+launch_status_passed 0
+launch_status_skipped 0
+launch_status_unknown 0
+launch_time_duration 204757
+launch_time_min_duration 3509
+launch_time_max_duration 33087
+launch_time_sum_duration 692088
+launch_time_start 1797711415715
+launch_time_stop 1797711620472
+launch_problems_asset_origin:_assets_from_forbidden_hosts 72
+launch_retries_retries 0
+launch_retries_run 72

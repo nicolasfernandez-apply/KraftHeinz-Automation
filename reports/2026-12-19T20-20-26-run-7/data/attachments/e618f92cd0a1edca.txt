@@ -1,0 +1,92 @@
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1707769520/dxp-images/brands/Lunchables/Lunchables-Navbar/Lunchables_logo_1_tntdzk.png
+    image — img[src], img[currentSrc], json-ld:image, json-ld:logo, json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url, network:image
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/r_8/c_limit,w_3840/v1/dxp-images/lunchables/products/00044700103197-chicken-dunks-with-chocolate-creme-cookies/marketing-view-color-front_content-hub-13682933_356f74e3a32b7cd775ca7cfb097fe46e?_a=BAVMn6ID0
+    image — img[src], img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/r_8/c_limit,w_640/v1/dxp-images/lunchables/products/00044700103197-chicken-dunks-with-chocolate-creme-cookies/marketing-view-color-front_content-hub-13682933_356f74e3a32b7cd775ca7cfb097fe46e?_a=BAVMn6ID0
+    image — img[currentSrc], img[srcset], network:image
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/r_8/c_limit,w_256/v1/dxp-images/lunchables/products/00044700103197-chicken-dunks-with-chocolate-creme-cookies/marketing-view-color-front_content-hub-13682933_356f74e3a32b7cd775ca7cfb097fe46e?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/r_8/c_limit,w_384/v1/dxp-images/lunchables/products/00044700103197-chicken-dunks-with-chocolate-creme-cookies/marketing-view-color-front_content-hub-13682933_356f74e3a32b7cd775ca7cfb097fe46e?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/r_8/c_limit,w_750/v1/dxp-images/lunchables/products/00044700103197-chicken-dunks-with-chocolate-creme-cookies/marketing-view-color-front_content-hub-13682933_356f74e3a32b7cd775ca7cfb097fe46e?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/r_8/c_limit,w_828/v1/dxp-images/lunchables/products/00044700103197-chicken-dunks-with-chocolate-creme-cookies/marketing-view-color-front_content-hub-13682933_356f74e3a32b7cd775ca7cfb097fe46e?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/r_8/c_limit,w_1080/v1/dxp-images/lunchables/products/00044700103197-chicken-dunks-with-chocolate-creme-cookies/marketing-view-color-front_content-hub-13682933_356f74e3a32b7cd775ca7cfb097fe46e?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/r_8/c_limit,w_1200/v1/dxp-images/lunchables/products/00044700103197-chicken-dunks-with-chocolate-creme-cookies/marketing-view-color-front_content-hub-13682933_356f74e3a32b7cd775ca7cfb097fe46e?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/r_8/c_limit,w_1920/v1/dxp-images/lunchables/products/00044700103197-chicken-dunks-with-chocolate-creme-cookies/marketing-view-color-front_content-hub-13682933_356f74e3a32b7cd775ca7cfb097fe46e?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/r_8/c_limit,w_2048/v1/dxp-images/lunchables/products/00044700103197-chicken-dunks-with-chocolate-creme-cookies/marketing-view-color-front_content-hub-13682933_356f74e3a32b7cd775ca7cfb097fe46e?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_3840/v1/dxp-images/lunchables/products/00044700103197-chicken-dunks-with-chocolate-creme-cookies/nutrition-fact-panel_content-hub-13683122_5ab2936ff2291a13fbce3dbd18a59e64?_a=BAVMn6ID0
+    image — img[src], img[srcset]
+https://cdn.allotta.io/image/upload/v1782108664/dxp-images/lunchables/products/00044700103197-chicken-dunks-with-chocolate-creme-cookies/marketing-view-color-front_content-hub-13682933_356f74e3a32b7cd775ca7cfb097fe46e.png
+    image — meta[og:image], meta[twitter:image], json-ld:image, json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1707851466/dxp-images/brands/Lunchables/Lunchables-Navbar/06_lemftl.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1707850563/dxp-images/brands/Lunchables/Lunchables-Navbar/11_wjc94g.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1707850621/dxp-images/brands/Lunchables/Lunchables-Navbar/12_tycglj.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1707850566/dxp-images/brands/Lunchables/Lunchables-Navbar/19_rwhx67.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1711222468/Universal_Nav_jehlwh.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1707850763/dxp-images/brands/Lunchables/Lunchables-Navbar/18_ydbsel.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1707850766/dxp-images/brands/Lunchables/Lunchables-Navbar/17_zorus4.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1707850769/dxp-images/brands/Lunchables/Lunchables-Navbar/08_gyij79.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1707850787/dxp-images/brands/Lunchables/Lunchables-Navbar/07_qv2agi.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1711221759/Universal_Nav_copy_mdsmj8.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1711222467/34_zqd3yk.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1698167329/dxp-images/brands/Brands%20Homepage/Universal%20NavBar/06_1_pex46r.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1711222467/33_lsda9u.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1707851272/dxp-images/brands/Lunchables/Lunchables-Navbar/02_vdteg6.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1711561315/28_cyrf3b.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1711560854/universal_nav_i4ccq9.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1711222658/29_xqpfpj.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1711221759/universal_nav_trxxxi.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1711221761/universal_nav_copy_2_e1fmws.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1714511943/universal_nav_dtrrzh.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1707852199/dxp-images/brands/Lunchables/Lunchables-Navbar/13_ncyi1g.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1707859492/dxp-images/lunchables/Filter_02_afdrwl.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/v1782108131/dxp-images/lunchables/products/00044700103197-chicken-dunks-with-chocolate-creme-cookies/nutrition-fact-panel_content-hub-13683122_5ab2936ff2291a13fbce3dbd18a59e64.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1698431090/Lunchables_daal4d.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1707859555/Filter_03_egcldo.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1707860355/dxp-images/lunchables/Filter_09_io9etl.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1707860180/Filter_08_fcitxr.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1707860085/dxp-images/lunchables/Filter_07_l9rxis.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1707859821/dxp-images/lunchables/Filter_04_cwc5qi.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1707859920/Filter_05_xxpmxa.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1707860025/dxp-images/lunchables/Filter_06_vxrlrn.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_828/v1/dxp-images/lunchables/products/00044700103197-chicken-dunks-with-chocolate-creme-cookies/marketing-view-color-front_content-hub-13682933_356f74e3a32b7cd775ca7cfb097fe46e?_a=BAVMn6ID0
+    image — network:image
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_1920/v1/dxp-images/lunchables/products/00044700103197-chicken-dunks-with-chocolate-creme-cookies/marketing-view-color-front_content-hub-13682933_356f74e3a32b7cd775ca7cfb097fe46e?_a=BAVMn6ID0
+    image — network:image

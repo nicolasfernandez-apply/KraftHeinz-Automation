@@ -1,0 +1,852 @@
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_96/v1/Cool_Whip_glhejx?_a=BAVMn6ID0
+    image — img[src], img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_48/v1/Cool_Whip_glhejx?_a=BAVMn6ID0
+    image — img[currentSrc], img[srcset], network:image
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_3840/v1/Original_Cheesecake_-_desktop_1_y70vxf?_a=BAVMn6ID0
+    image — img[src], img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_1920/v1/Original_Cheesecake_-_desktop_1_y70vxf?_a=BAVMn6ID0
+    image — img[currentSrc], img[srcset], network:image
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_640/v1/Original_Cheesecake_-_desktop_1_y70vxf?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_750/v1/Original_Cheesecake_-_desktop_1_y70vxf?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_828/v1/Original_Cheesecake_-_desktop_1_y70vxf?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_1080/v1/Original_Cheesecake_-_desktop_1_y70vxf?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_1200/v1/Original_Cheesecake_-_desktop_1_y70vxf?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_2048/v1/Original_Cheesecake_-_desktop_1_y70vxf?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_96/v1/philadelphia_iat5ui?_a=BAVMn6ID0
+    image — img[src], img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_48/v1/philadelphia_iat5ui?_a=BAVMn6ID0
+    image — img[currentSrc], img[srcset], network:image
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_96/v1/Jell-o_gvjsu5?_a=BAVMn6ID0
+    image — img[src], img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_48/v1/Jell-o_gvjsu5?_a=BAVMn6ID0
+    image — img[currentSrc], img[srcset], network:image
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_3840/v1/Chocolate_cookies_-_desktop_cbf5bm?_a=BAVMn6ID0
+    image — img[src], img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_1920/v1/Chocolate_cookies_-_desktop_cbf5bm?_a=BAVMn6ID0
+    image — img[currentSrc], img[srcset], network:image
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_640/v1/Chocolate_cookies_-_desktop_cbf5bm?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_750/v1/Chocolate_cookies_-_desktop_cbf5bm?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_828/v1/Chocolate_cookies_-_desktop_cbf5bm?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_1080/v1/Chocolate_cookies_-_desktop_cbf5bm?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_1200/v1/Chocolate_cookies_-_desktop_cbf5bm?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_2048/v1/Chocolate_cookies_-_desktop_cbf5bm?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_96/v1/Bakers_virlix?_a=BAVMn6ID0
+    image — img[src], img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_48/v1/Bakers_virlix?_a=BAVMn6ID0
+    image — img[currentSrc], img[srcset], network:image
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_96/v1/Jet-Puffed_hcuela?_a=BAVMn6ID0
+    image — img[src], img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_48/v1/Jet-Puffed_hcuela?_a=BAVMn6ID0
+    image — img[currentSrc], img[srcset], network:image
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_3840/v1/Cream_cheese_frosting_-_desktop_qtqwxx?_a=BAVMn6ID0
+    image — img[src], img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_1920/v1/Cream_cheese_frosting_-_desktop_qtqwxx?_a=BAVMn6ID0
+    image — img[currentSrc], img[srcset], network:image
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_640/v1/Cream_cheese_frosting_-_desktop_qtqwxx?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_750/v1/Cream_cheese_frosting_-_desktop_qtqwxx?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_828/v1/Cream_cheese_frosting_-_desktop_qtqwxx?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_1080/v1/Cream_cheese_frosting_-_desktop_qtqwxx?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_1200/v1/Cream_cheese_frosting_-_desktop_qtqwxx?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_2048/v1/Cream_cheese_frosting_-_desktop_qtqwxx?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_3840/v1/Marshmallow_bits_-_desktop_j2rglk?_a=BAVMn6ID0
+    image — img[src], img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_1920/v1/Marshmallow_bits_-_desktop_j2rglk?_a=BAVMn6ID0
+    image — img[currentSrc], img[srcset], network:image
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_640/v1/Marshmallow_bits_-_desktop_j2rglk?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_750/v1/Marshmallow_bits_-_desktop_j2rglk?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_828/v1/Marshmallow_bits_-_desktop_j2rglk?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_1080/v1/Marshmallow_bits_-_desktop_j2rglk?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_1200/v1/Marshmallow_bits_-_desktop_j2rglk?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_2048/v1/Marshmallow_bits_-_desktop_j2rglk?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_3840/v1/Snowmann_cookies_-_desktop_inglvn?_a=BAVMn6ID0
+    image — img[src], img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_1920/v1/Snowmann_cookies_-_desktop_inglvn?_a=BAVMn6ID0
+    image — img[currentSrc], img[srcset], network:image
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_640/v1/Snowmann_cookies_-_desktop_inglvn?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_750/v1/Snowmann_cookies_-_desktop_inglvn?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_828/v1/Snowmann_cookies_-_desktop_inglvn?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_1080/v1/Snowmann_cookies_-_desktop_inglvn?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_1200/v1/Snowmann_cookies_-_desktop_inglvn?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_2048/v1/Snowmann_cookies_-_desktop_inglvn?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_3840/v1/Cocoa_pie_-_desktop_u8jqta?_a=BAVMn6ID0
+    image — img[src], img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_1920/v1/Cocoa_pie_-_desktop_u8jqta?_a=BAVMn6ID0
+    image — img[currentSrc], img[srcset], network:image
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_640/v1/Cocoa_pie_-_desktop_u8jqta?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_750/v1/Cocoa_pie_-_desktop_u8jqta?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_828/v1/Cocoa_pie_-_desktop_u8jqta?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_1080/v1/Cocoa_pie_-_desktop_u8jqta?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_1200/v1/Cocoa_pie_-_desktop_u8jqta?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_2048/v1/Cocoa_pie_-_desktop_u8jqta?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_3840/v1/creative-divider-Homepage-2-D_zl5o8s?_a=BAVMn6ID0
+    image — img[src], img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_1920/v1/creative-divider-Homepage-2-D_zl5o8s?_a=BAVMn6ID0
+    image — img[currentSrc], img[srcset], network:image
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_640/v1/creative-divider-Homepage-2-D_zl5o8s?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_750/v1/creative-divider-Homepage-2-D_zl5o8s?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_828/v1/creative-divider-Homepage-2-D_zl5o8s?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_1080/v1/creative-divider-Homepage-2-D_zl5o8s?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_1200/v1/creative-divider-Homepage-2-D_zl5o8s?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_2048/v1/creative-divider-Homepage-2-D_zl5o8s?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_3840/v1/Reindeer_Cups_un22gk?_a=BAVMn6ID0
+    image — img[src], img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_1920/v1/Reindeer_Cups_un22gk?_a=BAVMn6ID0
+    image — img[currentSrc], img[srcset], network:image
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_640/v1/Reindeer_Cups_un22gk?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_750/v1/Reindeer_Cups_un22gk?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_828/v1/Reindeer_Cups_un22gk?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_1080/v1/Reindeer_Cups_un22gk?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_1200/v1/Reindeer_Cups_un22gk?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_2048/v1/Reindeer_Cups_un22gk?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_3840/v1/Original_Cream_Cheese_fk58qm?_a=BAVMn6ID0
+    image — img[src], img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_1920/v1/Original_Cream_Cheese_fk58qm?_a=BAVMn6ID0
+    image — img[currentSrc], img[srcset], network:image
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_640/v1/Original_Cream_Cheese_fk58qm?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_750/v1/Original_Cream_Cheese_fk58qm?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_828/v1/Original_Cream_Cheese_fk58qm?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_1080/v1/Original_Cream_Cheese_fk58qm?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_1200/v1/Original_Cream_Cheese_fk58qm?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_2048/v1/Original_Cream_Cheese_fk58qm?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_3840/v1/Peppermint_Cookie_Balls_ytk5d7?_a=BAVMn6ID0
+    image — img[src], img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_1920/v1/Peppermint_Cookie_Balls_ytk5d7?_a=BAVMn6ID0
+    image — img[currentSrc], img[srcset], network:image
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_640/v1/Peppermint_Cookie_Balls_ytk5d7?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_750/v1/Peppermint_Cookie_Balls_ytk5d7?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_828/v1/Peppermint_Cookie_Balls_ytk5d7?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_1080/v1/Peppermint_Cookie_Balls_ytk5d7?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_1200/v1/Peppermint_Cookie_Balls_ytk5d7?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_2048/v1/Peppermint_Cookie_Balls_ytk5d7?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_3840/v1/Semi-Sweet_Chocolate_vaydbp?_a=BAVMn6ID0
+    image — img[src], img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_1920/v1/Semi-Sweet_Chocolate_vaydbp?_a=BAVMn6ID0
+    image — img[currentSrc], img[srcset], network:image
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_640/v1/Semi-Sweet_Chocolate_vaydbp?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_750/v1/Semi-Sweet_Chocolate_vaydbp?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_828/v1/Semi-Sweet_Chocolate_vaydbp?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_1080/v1/Semi-Sweet_Chocolate_vaydbp?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_1200/v1/Semi-Sweet_Chocolate_vaydbp?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_2048/v1/Semi-Sweet_Chocolate_vaydbp?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_3840/v1/Peppermint_Cookie_Balls_1_hlruvr?_a=BAVMn6ID0
+    image — img[src], img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_1920/v1/Peppermint_Cookie_Balls_1_hlruvr?_a=BAVMn6ID0
+    image — img[currentSrc], img[srcset], network:image
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_640/v1/Peppermint_Cookie_Balls_1_hlruvr?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_750/v1/Peppermint_Cookie_Balls_1_hlruvr?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_828/v1/Peppermint_Cookie_Balls_1_hlruvr?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_1080/v1/Peppermint_Cookie_Balls_1_hlruvr?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_1200/v1/Peppermint_Cookie_Balls_1_hlruvr?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_2048/v1/Peppermint_Cookie_Balls_1_hlruvr?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_3840/v1/Marshmallow_Sprinkle_Cookies_ryhh3a?_a=BAVMn6ID0
+    image — img[src], img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_1920/v1/Marshmallow_Sprinkle_Cookies_ryhh3a?_a=BAVMn6ID0
+    image — img[currentSrc], img[srcset], network:image
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_640/v1/Marshmallow_Sprinkle_Cookies_ryhh3a?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_750/v1/Marshmallow_Sprinkle_Cookies_ryhh3a?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_828/v1/Marshmallow_Sprinkle_Cookies_ryhh3a?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_1080/v1/Marshmallow_Sprinkle_Cookies_ryhh3a?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_1200/v1/Marshmallow_Sprinkle_Cookies_ryhh3a?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_2048/v1/Marshmallow_Sprinkle_Cookies_ryhh3a?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_3840/v1/creative-divider-Homepage-1-D_afcapy?_a=BAVMn6ID0
+    image — img[src], img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_1920/v1/creative-divider-Homepage-1-D_afcapy?_a=BAVMn6ID0
+    image — img[currentSrc], img[srcset], network:image
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_640/v1/creative-divider-Homepage-1-D_afcapy?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_750/v1/creative-divider-Homepage-1-D_afcapy?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_828/v1/creative-divider-Homepage-1-D_afcapy?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_1080/v1/creative-divider-Homepage-1-D_afcapy?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_1200/v1/creative-divider-Homepage-1-D_afcapy?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_2048/v1/creative-divider-Homepage-1-D_afcapy?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_3840/v1/or_creative-content-panel_D_tsbf9u?_a=BAVMn6ID0
+    image — img[src], img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_1920/v1/or_creative-content-panel_D_tsbf9u?_a=BAVMn6ID0
+    image — img[currentSrc], img[srcset], network:image
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_640/v1/or_creative-content-panel_D_tsbf9u?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_750/v1/or_creative-content-panel_D_tsbf9u?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_828/v1/or_creative-content-panel_D_tsbf9u?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_1080/v1/or_creative-content-panel_D_tsbf9u?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_1200/v1/or_creative-content-panel_D_tsbf9u?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_2048/v1/or_creative-content-panel_D_tsbf9u?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_3840/v1/dxp-images/brands/Homepage/US/01_-_Taco_bell_gvehzg?_a=BAVMn6ID0
+    image — img[src], img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_1920/v1/dxp-images/brands/Homepage/US/01_-_Taco_bell_gvehzg?_a=BAVMn6ID0
+    image — img[currentSrc], img[srcset], network:image
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_640/v1/dxp-images/brands/Homepage/US/01_-_Taco_bell_gvehzg?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_750/v1/dxp-images/brands/Homepage/US/01_-_Taco_bell_gvehzg?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_828/v1/dxp-images/brands/Homepage/US/01_-_Taco_bell_gvehzg?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_1080/v1/dxp-images/brands/Homepage/US/01_-_Taco_bell_gvehzg?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_1200/v1/dxp-images/brands/Homepage/US/01_-_Taco_bell_gvehzg?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_2048/v1/dxp-images/brands/Homepage/US/01_-_Taco_bell_gvehzg?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_3840/v1/02_-_heinz_zlzm7c?_a=BAVMn6ID0
+    image — img[src], img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_1920/v1/02_-_heinz_zlzm7c?_a=BAVMn6ID0
+    image — img[currentSrc], img[srcset], network:image
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_640/v1/02_-_heinz_zlzm7c?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_750/v1/02_-_heinz_zlzm7c?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_828/v1/02_-_heinz_zlzm7c?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_1080/v1/02_-_heinz_zlzm7c?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_1200/v1/02_-_heinz_zlzm7c?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_2048/v1/02_-_heinz_zlzm7c?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_3840/v1/dxp-images/brands/Homepage/US/03_-_jello_1_wd15ya?_a=BAVMn6ID0
+    image — img[src], img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_1920/v1/dxp-images/brands/Homepage/US/03_-_jello_1_wd15ya?_a=BAVMn6ID0
+    image — img[currentSrc], img[srcset], network:image
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_640/v1/dxp-images/brands/Homepage/US/03_-_jello_1_wd15ya?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_750/v1/dxp-images/brands/Homepage/US/03_-_jello_1_wd15ya?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_828/v1/dxp-images/brands/Homepage/US/03_-_jello_1_wd15ya?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_1080/v1/dxp-images/brands/Homepage/US/03_-_jello_1_wd15ya?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_1200/v1/dxp-images/brands/Homepage/US/03_-_jello_1_wd15ya?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_2048/v1/dxp-images/brands/Homepage/US/03_-_jello_1_wd15ya?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_3840/v1/04_-_Cool_Whip_ydr6qj?_a=BAVMn6ID0
+    image — img[src], img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_1920/v1/04_-_Cool_Whip_ydr6qj?_a=BAVMn6ID0
+    image — img[currentSrc], img[srcset], network:image
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_640/v1/04_-_Cool_Whip_ydr6qj?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_750/v1/04_-_Cool_Whip_ydr6qj?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_828/v1/04_-_Cool_Whip_ydr6qj?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_1080/v1/04_-_Cool_Whip_ydr6qj?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_1200/v1/04_-_Cool_Whip_ydr6qj?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_2048/v1/04_-_Cool_Whip_ydr6qj?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_3840/v1/dxp-images/brands/Homepage/US/05_-_Velveeta_rovjc7?_a=BAVMn6ID0
+    image — img[src], img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_1920/v1/dxp-images/brands/Homepage/US/05_-_Velveeta_rovjc7?_a=BAVMn6ID0
+    image — img[currentSrc], img[srcset], network:image
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_640/v1/dxp-images/brands/Homepage/US/05_-_Velveeta_rovjc7?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_750/v1/dxp-images/brands/Homepage/US/05_-_Velveeta_rovjc7?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_828/v1/dxp-images/brands/Homepage/US/05_-_Velveeta_rovjc7?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_1080/v1/dxp-images/brands/Homepage/US/05_-_Velveeta_rovjc7?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_1200/v1/dxp-images/brands/Homepage/US/05_-_Velveeta_rovjc7?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_2048/v1/dxp-images/brands/Homepage/US/05_-_Velveeta_rovjc7?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_3840/v1/dxp-images/brands/Homepage/US/06_-_classico_tzraxe?_a=BAVMn6ID0
+    image — img[src], img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_1920/v1/dxp-images/brands/Homepage/US/06_-_classico_tzraxe?_a=BAVMn6ID0
+    image — img[currentSrc], img[srcset], network:image
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_640/v1/dxp-images/brands/Homepage/US/06_-_classico_tzraxe?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_750/v1/dxp-images/brands/Homepage/US/06_-_classico_tzraxe?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_828/v1/dxp-images/brands/Homepage/US/06_-_classico_tzraxe?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_1080/v1/dxp-images/brands/Homepage/US/06_-_classico_tzraxe?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_1200/v1/dxp-images/brands/Homepage/US/06_-_classico_tzraxe?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_2048/v1/dxp-images/brands/Homepage/US/06_-_classico_tzraxe?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_3840/v1/dxp-images/brands/Homepage/US/creative-divider_D_omh2rj?_a=BAVMn6ID0
+    image — img[src], img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_1920/v1/dxp-images/brands/Homepage/US/creative-divider_D_omh2rj?_a=BAVMn6ID0
+    image — img[currentSrc], img[srcset], network:image
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_640/v1/dxp-images/brands/Homepage/US/creative-divider_D_omh2rj?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_750/v1/dxp-images/brands/Homepage/US/creative-divider_D_omh2rj?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_828/v1/dxp-images/brands/Homepage/US/creative-divider_D_omh2rj?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_1080/v1/dxp-images/brands/Homepage/US/creative-divider_D_omh2rj?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_1200/v1/dxp-images/brands/Homepage/US/creative-divider_D_omh2rj?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_2048/v1/dxp-images/brands/Homepage/US/creative-divider_D_omh2rj?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_3840/v1/heinz-product_vq4ciu?_a=BAVMn6ID0
+    image — img[src], img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_1920/v1/heinz-product_vq4ciu?_a=BAVMn6ID0
+    image — img[currentSrc], img[srcset], network:image
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_640/v1/heinz-product_vq4ciu?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_750/v1/heinz-product_vq4ciu?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_828/v1/heinz-product_vq4ciu?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_1080/v1/heinz-product_vq4ciu?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_1200/v1/heinz-product_vq4ciu?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_2048/v1/heinz-product_vq4ciu?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_3840/v1/dxp-images/brands/Homepage/US/oscar_mayer-product_wvu2vy?_a=BAVMn6ID0
+    image — img[src], img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_1920/v1/dxp-images/brands/Homepage/US/oscar_mayer-product_wvu2vy?_a=BAVMn6ID0
+    image — img[currentSrc], img[srcset], network:image
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_640/v1/dxp-images/brands/Homepage/US/oscar_mayer-product_wvu2vy?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_750/v1/dxp-images/brands/Homepage/US/oscar_mayer-product_wvu2vy?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_828/v1/dxp-images/brands/Homepage/US/oscar_mayer-product_wvu2vy?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_1080/v1/dxp-images/brands/Homepage/US/oscar_mayer-product_wvu2vy?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_1200/v1/dxp-images/brands/Homepage/US/oscar_mayer-product_wvu2vy?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_2048/v1/dxp-images/brands/Homepage/US/oscar_mayer-product_wvu2vy?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_3840/v1/dxp-images/brands/Homepage/US/mio-product_in6dlz?_a=BAVMn6ID0
+    image — img[src], img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_1920/v1/dxp-images/brands/Homepage/US/mio-product_in6dlz?_a=BAVMn6ID0
+    image — img[currentSrc], img[srcset], network:image
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_640/v1/dxp-images/brands/Homepage/US/mio-product_in6dlz?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_750/v1/dxp-images/brands/Homepage/US/mio-product_in6dlz?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_828/v1/dxp-images/brands/Homepage/US/mio-product_in6dlz?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_1080/v1/dxp-images/brands/Homepage/US/mio-product_in6dlz?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_1200/v1/dxp-images/brands/Homepage/US/mio-product_in6dlz?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_2048/v1/dxp-images/brands/Homepage/US/mio-product_in6dlz?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_3840/v1/dxp-images/brands/Homepage/US/lunchables-product_t36fb1?_a=BAVMn6ID0
+    image — img[src], img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_1920/v1/dxp-images/brands/Homepage/US/lunchables-product_t36fb1?_a=BAVMn6ID0
+    image — img[currentSrc], img[srcset], network:image
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_640/v1/dxp-images/brands/Homepage/US/lunchables-product_t36fb1?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_750/v1/dxp-images/brands/Homepage/US/lunchables-product_t36fb1?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_828/v1/dxp-images/brands/Homepage/US/lunchables-product_t36fb1?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_1080/v1/dxp-images/brands/Homepage/US/lunchables-product_t36fb1?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_1200/v1/dxp-images/brands/Homepage/US/lunchables-product_t36fb1?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_2048/v1/dxp-images/brands/Homepage/US/lunchables-product_t36fb1?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_3840/v1/dxp-images/brands/Homepage/US/philadelphia-product_edqogm?_a=BAVMn6ID0
+    image — img[src], img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_1920/v1/dxp-images/brands/Homepage/US/philadelphia-product_edqogm?_a=BAVMn6ID0
+    image — img[currentSrc], img[srcset], network:image
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_640/v1/dxp-images/brands/Homepage/US/philadelphia-product_edqogm?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_750/v1/dxp-images/brands/Homepage/US/philadelphia-product_edqogm?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_828/v1/dxp-images/brands/Homepage/US/philadelphia-product_edqogm?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_1080/v1/dxp-images/brands/Homepage/US/philadelphia-product_edqogm?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_1200/v1/dxp-images/brands/Homepage/US/philadelphia-product_edqogm?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_2048/v1/dxp-images/brands/Homepage/US/philadelphia-product_edqogm?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_3840/v1/your_fav_products_koyl3x?_a=BAVMn6ID0
+    image — img[src], img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_1920/v1/your_fav_products_koyl3x?_a=BAVMn6ID0
+    image — img[currentSrc], img[srcset], network:image
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_640/v1/your_fav_products_koyl3x?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_750/v1/your_fav_products_koyl3x?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_828/v1/your_fav_products_koyl3x?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_1080/v1/your_fav_products_koyl3x?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_1200/v1/your_fav_products_koyl3x?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_2048/v1/your_fav_products_koyl3x?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_3840/v1/dxp-images/brands/Homepage/US/mac_cheese-product_vsagyw?_a=BAVMn6ID0
+    image — img[src], img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_1920/v1/dxp-images/brands/Homepage/US/mac_cheese-product_vsagyw?_a=BAVMn6ID0
+    image — img[currentSrc], img[srcset], network:image
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_640/v1/dxp-images/brands/Homepage/US/mac_cheese-product_vsagyw?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_750/v1/dxp-images/brands/Homepage/US/mac_cheese-product_vsagyw?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_828/v1/dxp-images/brands/Homepage/US/mac_cheese-product_vsagyw?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_1080/v1/dxp-images/brands/Homepage/US/mac_cheese-product_vsagyw?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_1200/v1/dxp-images/brands/Homepage/US/mac_cheese-product_vsagyw?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_2048/v1/dxp-images/brands/Homepage/US/mac_cheese-product_vsagyw?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_3840/v1/or_creative-content-panel_D_xwywp7?_a=BAVMn6ID0
+    image — img[src], img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_1920/v1/or_creative-content-panel_D_xwywp7?_a=BAVMn6ID0
+    image — img[currentSrc], img[srcset], network:image
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_640/v1/or_creative-content-panel_D_xwywp7?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_750/v1/or_creative-content-panel_D_xwywp7?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_828/v1/or_creative-content-panel_D_xwywp7?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_1080/v1/or_creative-content-panel_D_xwywp7?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_1200/v1/or_creative-content-panel_D_xwywp7?_a=BAVMn6ID0
+    image — img[srcset]
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_2048/v1/or_creative-content-panel_D_xwywp7?_a=BAVMn6ID0
+    image — img[srcset]
+https://cdn.allotta.io/image/upload/v1714406030/dxp-images/brands/Homepage/KHlogo_adw1ad.png
+    image — meta[og:image], meta[twitter:image], json-ld:image, json-ld:logo
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1696430237/dxp-images/brands/Mega%20Menu/Home-%20first%20level.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1735240584/Products_1_hoy13k.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1735240579/Popular_Products_hrrpri.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1737376889/Lunchables_yjy1x1.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1737376963/Chocolate_Baking_Bar_ed7x5o.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1737376913/Cream_Cheese_bujamn.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1737376948/Energy_Water_Enhancer_lorlgq.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1737376923/Kraft_Dressing_3_omkvxz.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1737376927/Jell-O_1_divtwg.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1737376896/Claussen_1_efwmiz.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1735240602/Shop_by_Brands_z91eus.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1735240550/Lunchables_enjan2.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1753865802/Megamenu_d8ncjl.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1735240544/KMC_wrgmau.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1735240573/Philadelphia_twb1yt.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1735240567/Oscar_Mayer_jq9gkd.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1735240643/Caprisun_etb4zm.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1735240613/Sure_Jell_nntqwl.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1735240532/Jell-O_fopots.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1735240619/Velveeta_xslhxv.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1735240561/Ore-Ida_dlg32p.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1735240555/Mio_bumejt.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1735241211/Original_Cream_Cheese_Frosting_la32yb.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1735241218/A1_Sauce_q8yk9s.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1735240637/All_Products_gwz9ax.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1696430423/dxp-images/brands/Mega%20Menu/Brands-first%20level.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1696431086/dxp-images/brands/Mega%20Menu/All_Brands-second%20level.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1696431154/dxp-images/brands/Mega%20Menu/A1-%20second%20level.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1696433134/dxp-images/brands/Mega%20Menu/Jell-O_second%20level.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1696431291/dxp-images/brands/Mega%20Menu/Singles-second%20level.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1696431385/dxp-images/brands/Mega%20Menu/Velveeta-second%20level.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1756193423/Maxwell-Logo_rb4ehb.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1696432987/dxp-images/brands/Mega%20Menu/Jet-Puffed_second%20level.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1696433986/dxp-images/brands/Mega%20Menu/Shake_N_Bake-second%20level.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1696431468/dxp-images/brands/Mega%20Menu/Claussen_second%20level.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1696431748/dxp-images/brands/Mega%20Menu/Miracle-second%20level.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1696434122/dxp-images/brands/Mega%20Menu/Stove_Top-second%20level.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1696432856/dxp-images/brands/Mega%20Menu/Cool-second%20level.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1696432172/dxp-images/brands/Mega%20Menu/Baker_second%20level.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1696432756/dxp-images/brands/Mega%20Menu/caramels-second%20level.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1696434319/dxp-images/brands/Mega%20Menu/Sure_Jell-second%20level.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1696434798/dxp-images/brands/Mega%20Menu/Taco_Bell-seond%20level.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1711118638/dxp-images/brands/Mega%20Menu/Bagel.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1711118819/dxp-images/brands/Mega%20Menu/boca.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1711118846/dxp-images/brands/Mega%20Menu/Bulls_Eye.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1711118859/dxp-images/brands/Mega%20Menu/Caprisun.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1711118833/dxp-images/brands/Mega%20Menu/Classico.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1711118872/dxp-images/brands/Mega%20Menu/Crystal_light.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1711118996/dxp-images/brands/Mega%20Menu/delimex.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1711119023/dxp-images/brands/Mega%20Menu/Devour.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1711119142/dxp-images/brands/Mega%20Menu/Gevalia.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1711119154/dxp-images/brands/Mega%20Menu/just-crack-an-egg.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1711119199/dxp-images/brands/Mega%20Menu/Kool-aid.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1711119010/dxp-images/brands/Mega%20Menu/Ore-Ida.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1711545504/dxp-images/brands/Mega%20Menu/Mio.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1711545501/dxp-images/brands/Mega%20Menu/Oscar_Mayer.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1696435311/dxp-images/brands/Mega%20Menu/KMC_second%20level.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1714511544/Homepage_Carousel_yuiqxv.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1757073799/brand_card_tosx7k.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1696430427/dxp-images/brands/Mega%20Menu/Recipes-first%20level.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1698329571/dxp-images/brands/Mega%20Menu/Prep_Type_2nd%20level.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1698329557/dxp-images/brands/Mega%20Menu/0-15_h45hte.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1698329561/dxp-images/brands/Mega%20Menu/15-30_vzakur.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1696437487/dxp-images/brands/Mega%20Menu/meal%20type%20-%20second%20level.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1698329272/dxp-images/brands/Mega%20Menu/Appetizers_yhxexq.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1698329172/dxp-images/brands/Mega%20Menu/Breakfast_Brunch_a1c3gc.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1698329175/dxp-images/brands/Mega%20Menu/Desserts_if47te.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1698329125/dxp-images/brands/Mega%20Menu/Dinners_jkmj7c.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1698329128/dxp-images/brands/Mega%20Menu/Drinks_tjhtkw.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1698329269/dxp-images/brands/Mega%20Menu/Lunch_ycm7eh.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1698329222/dxp-images/brands/Mega%20Menu/Snacks_zjvp3f.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1696438266/dxp-images/brands/Mega%20Menu/Recipes%20-%20Categories%20-%20Brands.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1698440112/dxp-images/brands/Mega%20Menu/Philadelphia_y5arwl.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1697571896/dxp-images/brands/Mega%20Menu/Kraft_Dressing_1_pjrxjw.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1697571835/dxp-images/brands/Mega%20Menu/Kraft_BBQ_1_qq97d5.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1696441123/dxp-images/brands/Mega%20Menu/Featured%20Recipe%201.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1696441140/dxp-images/brands/Mega%20Menu/Featured%20Recipe%202.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1696436746/dxp-images/brands/Mega%20Menu/All%20recipes%20-%20second%20level.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1711222792/23_koo2hd.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1753771846/Universal_Nav_rmzgey.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1698431896/dxp-images/brands/Homepage/15_s0gvd2.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1698167305/dxp-images/brands/Brands%20Homepage/Universal%20NavBar/03_1_emvyyn.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1714511943/universal_nav_dtrrzh.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1711222467/33_lsda9u.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1754888527/Kraft-sauces-img-updated_wlxyo6.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1711222468/Universal_Nav_jehlwh.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1711561315/28_cyrf3b.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1711222467/34_zqd3yk.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1711221759/universal_nav_trxxxi.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1698167298/dxp-images/brands/Brands%20Homepage/Universal%20NavBar/04_1_aencxn.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1698167333/dxp-images/brands/Brands%20Homepage/Universal%20NavBar/05_1_ro4trv.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1711222658/29_xqpfpj.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1706048484/dxp-images/brands/Brands%20Homepage/Sure-Jell/universal_nav_pipd2j.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1746206386/WC_rfmexx.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1795637053/Cool_Whip_glhejx.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url, json#__NEXT_DATA__:original_transformed_url
+https://cdn.allotta.io/video/upload/f_auto/q_auto/v1795636966/saduujortizxincvv0et.mp4
+    video — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url, json#__NEXT_DATA__:original_transformed_url, network:media
+https://cdn.allotta.io/video/upload/f_auto/q_auto/v1795636963/xfvscqvvydek81vxpknd.mp4
+    video — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url, json#__NEXT_DATA__:original_transformed_url
+https://cdn.allotta.io/image/upload/v1788847292/dxp-images/brands/products/00043000009536-original-whipped-topping/marketing-view-color-front_content-hub-13626676_f7c316edb485f4f8b28f3baea37e5514.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/v1780293724/dxp-images/brands/products/00043000009604-original-whipped-topping/marketing-view-color-front_content-hub-13626710_3be1ec6a142708610332ef3b19297fd4.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/v1712518854/dxp-images/brands/products/00043000079232-original-whipped-topping/marketing-view-color-front_8ca994e59595bde371a992e08d606f08fbf7e566_058d7b318cac7026581f534f3a92ede5.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1791402477/philadelphia_iat5ui.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url, json#__NEXT_DATA__:original_transformed_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1795722634/Original_Cheesecake_-_desktop_1_y70vxf.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url, json#__NEXT_DATA__:original_transformed_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1795722634/Original_Cheesecake_-_mobile_1_msrfrv.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url, json#__NEXT_DATA__:original_transformed_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1795637054/Jell-o_gvjsu5.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url, json#__NEXT_DATA__:original_transformed_url
+https://cdn.allotta.io/video/upload/f_auto/q_auto/v1795636978/qp7qhqyltk0dbjayygj8.mp4
+    video — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url, json#__NEXT_DATA__:original_transformed_url, network:media
+https://cdn.allotta.io/image/upload/v1712524375/dxp-images/brands/products/00043000204313-chocolate-instant-pudding--pie-filling-mix/marketing-view-color-front_content-hub-7875909_2f8d597acfeb8aef06e7f1eb8514ad1f.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/v1712524376/dxp-images/brands/products/00043000204719-chocolate-instant-pudding--pie-filling-mix/marketing-view-color-front_content-hub-8652184_c8ed9d205374b231604e403f1790733d.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1795637053/Bakers_virlix.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url, json#__NEXT_DATA__:original_transformed_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1795636961/Chocolate_cookies_-_desktop_cbf5bm.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url, json#__NEXT_DATA__:original_transformed_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1795719928/Chocolate_cookies_-_desktop_2_kfkale.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url, json#__NEXT_DATA__:original_transformed_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1795637053/Jet-Puffed_hcuela.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url, json#__NEXT_DATA__:original_transformed_url
+https://cdn.allotta.io/video/upload/f_auto/q_auto/v1795636979/vplznytnzuweuyzhmczi.mp4
+    video — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url, json#__NEXT_DATA__:original_transformed_url, network:media
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1795636964/Cream_cheese_frosting_-_desktop_qtqwxx.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url, json#__NEXT_DATA__:original_transformed_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1795719928/Cream_cheese_frosting_-_mobile_1_p2nrlm.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url, json#__NEXT_DATA__:original_transformed_url
+https://cdn.allotta.io/image/upload/v1747113381/dxp-images/brands/products/00021000084463-original-cream-cheese-frosting/marketing-view-color-front_content-hub-11134692_87e5934e66f5dbb85f6b28d017d4732d.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1795636984/Marshmallow_bits_-_desktop_j2rglk.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url, json#__NEXT_DATA__:original_transformed_url
+https://cdn.allotta.io/image/upload/v1714531942/dxp-images/brands/products/00600699001434-vanilla-marshmallow-bits/marketing-view-color-front_d27667e695330ad5266ba08b275e2bb389e1bb43_e4d30675220de37d594a2ac24667dfd2.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1795636960/Snowmann_cookies_-_desktop_inglvn.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url, json#__NEXT_DATA__:original_transformed_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1795636964/Cocoa_pie_-_desktop_u8jqta.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url, json#__NEXT_DATA__:original_transformed_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1754565414/creative-divider-Homepage-2-D_zl5o8s.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1754565417/creative-divider-Homepage-2-M_bvrsuc.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1795715458/Reindeer_Cups_un22gk.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url, json#__NEXT_DATA__:original_transformed_url
+https://cdn.allotta.io/image/upload/v1725250126/dxp-images/brands/products/00021000000142-original-cream-cheese-spread/marketing-view-color-front_content-hub-10198847_f45199a53ebfd7eebca1c62218241801.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/v1725840054/dxp-images/brands/products/00021000616886-original-cream-cheese-spread/marketing-view-color-front_content-hub-10091169_9cd66da1198570bd9336ec87c629953c.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/v1725870048/dxp-images/brands/products/00021000612154-original-cream-cheese-spread/marketing-view-color-front_content-hub-9988873_3315581e6ae06306e6aa9c510c708b2d.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1795715458/Original_Cream_Cheese_fk58qm.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url, json#__NEXT_DATA__:original_transformed_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1795715458/Peppermint_Cookie_Balls_ytk5d7.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url, json#__NEXT_DATA__:original_transformed_url
+https://cdn.allotta.io/image/upload/v1715193294/dxp-images/brands/products/00043000054024-semi-sweet-chocolate-premium-baking-bar-with-56-cacao/marketing-view-color-front_content-hub-9830030_d3b5291a172abbe8b010a51567ac5b04.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1795715458/Semi-Sweet_Chocolate_vaydbp.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url, json#__NEXT_DATA__:original_transformed_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1795715458/Peppermint_Cookie_Balls_1_hlruvr.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url, json#__NEXT_DATA__:original_transformed_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1795715458/Marshmallow_Sprinkle_Cookies_ryhh3a.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url, json#__NEXT_DATA__:original_transformed_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1754565408/creative-divider-Homepage-1-D_afcapy.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1754565410/creative-divider-Homepage-1-M_le9qtg.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1739301876/or_creative-content-panel_D_tsbf9u.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1739301874/or_creative-content-panel_M_miub20.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/video/upload/f_auto/q_auto/v1720533584/d53yrg3bgakx41lmkob0.mp4
+    video — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url, network:media
+https://cdn.allotta.io/video/upload/f_auto/q_auto/v1719436478/dxp-images/brands/Homepage/US/ved8pdqwmfwfunqytkgq.mp4
+    video — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1720719519/dxp-images/brands/Homepage/US/01_-_Taco_bell_gvehzg.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1753275980/02_-_heinz_zlzm7c.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1753275982/03_-_heinz_hxtvxi.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1720719519/dxp-images/brands/Homepage/US/03_-_jello_1_wd15ya.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1720722679/dxp-images/brands/Homepage/US/04_-_jell-o_tq2cy6.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1765190491/04_-_Cool_Whip_ydr6qj.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url, json#__NEXT_DATA__:original_transformed_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1765190491/01_-_Cool_Whip_jrgk19.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url, json#__NEXT_DATA__:original_transformed_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1720719520/dxp-images/brands/Homepage/US/05_-_Velveeta_rovjc7.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1720723521/dxp-images/brands/Homepage/US/02_-_Velveeta_hbziuq.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1720724147/dxp-images/brands/Homepage/US/06_-_classico_tzraxe.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1720724227/dxp-images/brands/Homepage/US/05_-_classico_xyxj6m.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1719438170/dxp-images/brands/Homepage/US/creative-divider_D_omh2rj.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1719438169/dxp-images/brands/Homepage/US/creative-divider_M_itainb.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1753274715/heinz-product_vq4ciu.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1719503020/dxp-images/brands/Homepage/US/oscar_mayer-product_wvu2vy.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1719503023/dxp-images/brands/Homepage/US/mio-product_in6dlz.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1719503026/dxp-images/brands/Homepage/US/lunchables-product_t36fb1.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1719503036/dxp-images/brands/Homepage/US/philadelphia-product_edqogm.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1757073798/your_fav_products_koyl3x.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1719503017/dxp-images/brands/Homepage/US/mac_cheese-product_vsagyw.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/video/upload/f_auto/q_auto/v1750925862/x4pjd2b9zatbbcqi48bm.mp4
+    video — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url, network:media
+https://cdn.allotta.io/video/upload/f_auto/q_auto/v1750925863/w6otwjiflmvjncffgefl.mp4
+    video — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1719502508/dxp-images/brands/Homepage/US/creative-divider_D_qw0cc0.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1719502508/dxp-images/brands/Homepage/US/creative-divider_M_ybfdss.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1719606589/or_creative-content-panel_D_xwywp7.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1719502509/dxp-images/brands/Homepage/US/or_creative-content-panel_M_y2dje5.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_1920/v1/dxp-images/brands/Mega%20Menu/Home-%20first%20level?_a=BAVMn6ID0
+    image — network:image
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_1920/v1/Products_1_hoy13k?_a=BAVMn6ID0
+    image — network:image
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_1920/v1/creative-divider-Homepage-2-M_bvrsuc?_a=BAVMn6ID0
+    image — network:image
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_1920/v1/Chocolate_cookies_-_desktop_2_kfkale?_a=BAVMn6ID0
+    image — network:image
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_1920/v1/Original_Cheesecake_-_mobile_1_msrfrv?_a=BAVMn6ID0
+    image — network:image
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_1920/v1/dxp-images/brands/Mega%20Menu/Recipes-first%20level?_a=BAVMn6ID0
+    image — network:image
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_1920/v1/dxp-images/brands/Mega%20Menu/Brands-first%20level?_a=BAVMn6ID0
+    image — network:image
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_1920/v1/Cream_cheese_frosting_-_mobile_1_p2nrlm?_a=BAVMn6ID0
+    image — network:image
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_32/v1/Jell-o_gvjsu5?_a=BAVMn6ID0
+    image — network:image
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_32/v1/philadelphia_iat5ui?_a=BAVMn6ID0
+    image — network:image
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_32/v1/Jet-Puffed_hcuela?_a=BAVMn6ID0
+    image — network:image
+https://res.cloudinary.com/kraft-heinz-whats-cooking-ca/image/upload/f_auto/q_auto/c_limit,w_1920/v1/creative-divider-Homepage-1-M_le9qtg?_a=BAVMn6ID0
+    image — network:image

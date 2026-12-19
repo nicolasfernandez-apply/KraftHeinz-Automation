@@ -1,0 +1,48 @@
+https://cdn.allotta.io/video/upload/f_auto/q_auto/v1792598228/dt2hk6bzn778v0k6gu7a.mp4
+    video — video[src], video[currentSrc], json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url, json#__NEXT_DATA__:original_transformed_url, network:media
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1707769520/dxp-images/brands/Lunchables/Lunchables-Navbar/Lunchables_logo_1_tntdzk.png
+    image — meta[og:image], meta[twitter:image], json-ld:image, json-ld:logo, json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1707851466/dxp-images/brands/Lunchables/Lunchables-Navbar/06_lemftl.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1707850563/dxp-images/brands/Lunchables/Lunchables-Navbar/11_wjc94g.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1707850621/dxp-images/brands/Lunchables/Lunchables-Navbar/12_tycglj.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1707850566/dxp-images/brands/Lunchables/Lunchables-Navbar/19_rwhx67.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1711222468/Universal_Nav_jehlwh.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1707850763/dxp-images/brands/Lunchables/Lunchables-Navbar/18_ydbsel.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1707850766/dxp-images/brands/Lunchables/Lunchables-Navbar/17_zorus4.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1707850769/dxp-images/brands/Lunchables/Lunchables-Navbar/08_gyij79.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1707850787/dxp-images/brands/Lunchables/Lunchables-Navbar/07_qv2agi.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1711221759/Universal_Nav_copy_mdsmj8.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1711222467/34_zqd3yk.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1698167329/dxp-images/brands/Brands%20Homepage/Universal%20NavBar/06_1_pex46r.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1711222467/33_lsda9u.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1707851272/dxp-images/brands/Lunchables/Lunchables-Navbar/02_vdteg6.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1711561315/28_cyrf3b.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1711560854/universal_nav_i4ccq9.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1711222658/29_xqpfpj.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1711221759/universal_nav_trxxxi.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1711221761/universal_nav_copy_2_e1fmws.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1714511943/universal_nav_dtrrzh.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/image/upload/f_auto/q_auto/v1707852199/dxp-images/brands/Lunchables/Lunchables-Navbar/13_ncyi1g.png
+    image — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url
+https://cdn.allotta.io/video/upload/f_auto/q_auto/v1792679965/by37cod1jay73keqw5fn.mp4
+    video — json#__NEXT_DATA__:url, json#__NEXT_DATA__:secure_url, json#__NEXT_DATA__:original_transformed_url
