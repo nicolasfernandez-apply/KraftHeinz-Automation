@@ -1,6 +1,16 @@
 {
   "runs": [
     {
+      "runStamp": "2026-12-19T20-12-07-run-6",
+      "date": "2026-12-19T20:12:07.335Z",
+      "runNumber": 6,
+      "runId": "50533748998",
+      "buildUrl": "https://github.com/nicolasfernandez-apply/KraftHeinz-Automation/actions/runs/50533748998",
+      "reportPath": "reports/2026-12-19T20-12-07-run-6/index.html",
+      "pages": [],
+      "sha": "1070d87"
+    },
+    {
       "runStamp": "2026-12-19T20-10-34-run-5",
       "date": "2026-12-19T20:10:34.369Z",
       "runNumber": 5,
